@@ -2,15 +2,15 @@
   "items": [
     {
       "title": "New Tracks | Out Now!",
-      "description": "Check out this weeks new tracks!.\n\nDrop 1: Driver's Test & Bloons Rock Party - Wednesday!\nDrop 2: Concept Of Grime & Power Attack - Friday!",
-      "imageUrl": "https://raw.githubusercontent.com/Hiteria-Village/api/main/api/news/octave_week_42.png",
-      "tabActiveTime": 	1794578400      
+      "description": "Check out this weeks new tracks!.\n\nDrop 1: Feel Again & It'll Be a Long Time - Wednesday!\nDrop 2: Red Like Roses Part II & Good Days Bad Days - Friday!",
+      "imageUrl": "https://raw.githubusercontent.com/Hiteria-Village/api/main/api/news/octave_week_43.png",
+      "tabActiveTime": 	1796047200      
     },
     {
       "title": "Last Weeks Tracks | Out Now!",
       "description": "Check out last weeks releases!",
-      "imageUrl": "https://raw.githubusercontent.com/Hiteria-Village/api/main/api/news/octave_shockdrop1.png",
-      "tabActiveTime": 	1794578400
+      "imageUrl": "https://raw.githubusercontent.com/Hiteria-Village/api/main/api/news/octave_octave_week_42.png",
+      "tabActiveTime": 	1796047200
     }
   ]
 }            

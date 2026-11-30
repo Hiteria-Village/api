@@ -3545,7 +3545,7 @@
     "bpm": 128,
     "key": "F# Minor",
     "duration": "2m 09s",
-    "album": "Single",
+    "album": "Bloons Monkey City (Original Soundtrack)",
     "genre": "Dance/Electronic",
     "rating": "Everyone",
     "difficulties": {
@@ -9611,5 +9611,201 @@
       "drums": ""
     },
     "charter": "Mechaclank"
+  },
+  "feelagain": {
+    "title": "Feel Again",
+    "artist": "Netsky, Hannah Boleyn",
+    "releaseYear": 2026,
+    "cover": "feelagain.png",
+    "bpm": 140,
+    "key": "F minor",
+    "duration": "3m 28s",
+    "album": "Feel Again (Single)",
+    "genre": "Dance/Electronic",
+    "rating": "Everyone",
+    "difficulties": {
+      "vocals": 1,
+      "lead": 3,
+      "bass": 3,
+      "drums": 4,
+      "plastic-bass": -1,
+      "plastic-drums": -1,
+      "plastic-guitar": -1
+    },
+    "createdAt": "2026-12-04T00:00:00.000Z",
+    "lastFeatured": "2026-12-04T00:00:00.000Z",
+    "complete": "100%",
+    "spotify": "4i9ay73aSChB8q4KeGDBIl",
+    "videoUrl": "feelagain.mp4",
+    "videoPosition": 50,
+    "loading_phrase": "oct_sid_183.png",
+    "rank": true,
+    "previewUrl": "/api/assets/audio/feelagain.mp3",
+    "shop": false,
+    "sid": "sid_183",
+    "modalShadowColors": {
+      "default": {
+        "color1": "#8a2be2",
+        "color2": "#4b0082"
+      },
+      "hover": {
+        "color1": "#4b0082",
+        "color2": "#8a2be2"
+      }
+    },
+    "youtubeLinks": {
+      "vocals": "",
+      "lead": "",
+      "bass": "",
+      "drums": ""
+    },
+    "charter": "Eezku"
+  },
+  "gooddaysbaddays": {
+    "title": "Good Days Bad Days",
+    "artist": "daiki kasho",
+    "releaseYear": 2003,
+    "cover": "gooddaysbaddays.png",
+    "bpm": 155,
+    "key": "C major",
+    "duration": "5m 37s",
+    "album": "GRAN TURISMO 7 ORIGINAL SOUNDTRACK BEST LAP (vol.1)",
+    "genre": "Rock/Metal",
+    "rating": "Everyone",
+    "difficulties": {
+      "vocals": 1,
+      "lead": 4,
+      "bass": 3,
+      "drums": 4,
+      "plastic-bass": -1,
+      "plastic-drums": -1,
+      "plastic-guitar": -1
+    },
+    "createdAt": "2026-12-04T00:00:00.000Z",
+    "lastFeatured": "2026-12-04T00:00:00.000Z",
+    "complete": "100%",
+    "spotify": "6g6baI6A4Hto6GZl1bvrxN",
+    "videoUrl": "grandturismo.mp4",
+    "videoPosition": 50,
+    "loading_phrase": "oct_sid_193.png",
+    "rank": true,
+    "previewUrl": "/api/assets/audio/gooddaysbaddays.mp3",
+    "shop": false,
+    "sid": "sid_193",
+    "modalShadowColors": {
+      "default": {
+        "color1": "#8a2be2",
+        "color2": "#4b0082"
+      },
+      "hover": {
+        "color1": "#4b0082",
+        "color2": "#8a2be2"
+      }
+    },
+    "youtubeLinks": {
+      "vocals": "",
+      "lead": "",
+      "bass": "",
+      "drums": ""
+    },
+    "charter": "Eezku"
+  },
+  "redlikerosespartii": {
+    "title": "Red Like Roses Part II",
+    "artist": "Jeff Williams ft. Casey Lee Williams, Sandy Casey",
+    "releaseYear": 2013,
+    "cover": "redlikerosespartii.png",
+    "bpm": 105,
+    "key": "E minor",
+    "duration": "4m 03s",
+    "album": "Songs Part One",
+    "genre": "Rock/Metal",
+    "rating": "Everyone",
+    "difficulties": {
+      "vocals": 4,
+      "lead": 3,
+      "bass": 3,
+      "drums": 5,
+      "plastic-bass": -1,
+      "plastic-drums": -1,
+      "plastic-guitar": -1
+    },
+    "createdAt": "2026-12-04T00:00:00.000Z",
+    "lastFeatured": "2026-12-04T00:00:00.000Z",
+    "complete": "100%",
+    "spotify": "6h9BqyYaqBHXn6jshAoNm4",
+    "videoUrl": "redlikerosespartii.mp4",
+    "videoPosition": 50,
+    "loading_phrase": "oct_sid_199.png",
+    "rank": true,
+    "previewUrl": "/api/assets/audio/redlikerosespartii.mp3",
+    "shop": false,
+    "sid": "sid_199",
+    "modalShadowColors": {
+      "default": {
+        "color1": "#8a2be2",
+        "color2": "#4b0082"
+      },
+      "hover": {
+        "color1": "#4b0082",
+        "color2": "#8a2be2"
+      }
+    },
+    "youtubeLinks": {
+      "vocals": "",
+      "lead": "",
+      "bass": "",
+      "drums": ""
+    },
+    "charter": "Mechaclank"
+  },
+  "itllbealongtime": {
+    "title": "It'll Be a Long Time",
+    "artist": "The Offspring",
+    "releaseYear": 1994,
+    "cover": "itllbealongtime.png",
+    "bpm": 160,
+    "key": "G major",
+    "duration": "2m 47s",
+    "album": "Smash",
+    "genre": "Punk/Ska/Hardcore",
+    "rating": "Everyone",
+    "difficulties": {
+      "vocals": 3,
+      "lead": 4,
+      "bass": 3,
+      "drums": 4,
+      "plastic-bass": -1,
+      "plastic-drums": -1,
+      "plastic-guitar": -1
+    },
+    "createdAt": "2026-12-04T00:00:00.000Z",
+    "lastFeatured": "2026-12-04T00:00:00.000Z",
+    "complete": "100%",
+    "spotify": "7AlhX0qiNi1zo2k9VPCSOg",
+    "videoUrl": "itllbealongtime.mp4",
+    "videoPosition": 50,
+    "loading_phrase": "oct_sid_203.png",
+    "rank": true,
+    "previewUrl": "/api/assets/audio/itllbealongtime.mp3",
+    "shop": false,
+    "sid": "sid_203",
+    "modalShadowColors": {
+      "default": {
+        "color1": "#8a2be2",
+        "color2": "#4b0082"
+      },
+      "hover": {
+        "color1": "#4b0082",
+        "color2": "#8a2be2"
+      }
+    },
+    "youtubeLinks": {
+      "vocals": "",
+      "lead": "",
+      "bass": "",
+      "drums": ""
+    },
+    "charter": "Equinox"
   }
 }
