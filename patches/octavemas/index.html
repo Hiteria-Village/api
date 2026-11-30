@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <meta name="theme-color" content="#000000">
+    <meta name="description" content="Octave | 11/13/26  Patch Notes">
+    <meta property="og:title" content="Octave | 11/13/26 - Hiteria Village">
+    <meta property="og:description" content="Octavemas Update">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://hiteriavillage.github.io/assets/images/logo.png">
+    <meta property="og:url" content="https://hiteriavillage.github.io/patches/octavemas.html">
+    <meta property="og:site_name" content="Hiteria Village">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Octave | 12/01/26 - Hiteria Village">
+    <meta name="twitter:description" content="Octavemas Update">
+    <meta name="twitter:image" content="https://hiteriavillage.github.io/assets/images/logo.png">
+    <title>Octave | 12/01/26 - Hiteria Village</title>
+    <link rel="icon" type="image/x-icon" href="../../favicon.ico">
+    <link rel="icon" type="image/png" href="../../assets/images/logo.png">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #4a5568 0%, #2d3748 25%, #1a202c 50%, #2b6cb0 75%, #3182ce 100%);
+            background-size: 400% 400%;
+            animation: waveGradient 8s ease-in-out infinite;
+            min-height: 100vh;
+            color: white;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(59, 130, 246, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(107, 114, 128, 0.3) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(75, 85, 99, 0.2) 0%, transparent 50%);
+            z-index: -1;
+        }
+
+        @keyframes waveGradient {
+            0%, 100% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        .header img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.3));
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            font-weight: 700;
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .back-button {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50px;
+            padding: 12px 20px;
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .back-button:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: rgba(255, 255, 255, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .content-container {
+            max-width: 900px;
+            margin: 0 auto;
+            animation: fadeInUp 1s ease-in;
+        }
+
+        .patch-container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 30px;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .patch-container:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: rgba(255, 255, 255, 0.4);
+        }
+
+        .patch-date {
+            font-size: 0.9em;
+            opacity: 0.7;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .patch-section {
+            margin-bottom: 50px;
+        }
+
+        .patch-section h3 {
+            font-size: 2.2em;
+            font-weight: 700;
+            margin-bottom: 25px;
+            color: #fff;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+            border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+            padding-bottom: 10px;
+        }
+
+        .patch-subsection {
+            margin-bottom: 30px;
+        }
+
+        .patch-subsection h4 {
+            font-size: 1.4em;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #e0e0e0;
+            text-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .patch-section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .patch-section li {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 6px;
+            padding: 12px 16px;
+            margin-bottom: 8px;
+            border-left: 3px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.2s ease;
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+
+        .patch-section li:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-left-color: rgba(255, 255, 255, 0.5);
+        }
+
+        .patch-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin: 25px 0;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .patch-image-caption {
+            text-align: center;
+            font-size: 0.9em;
+            opacity: 0.7;
+            margin-top: -15px;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            margin: 25px 0;
+            border-radius: 12px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 12px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .header img {
+                width: 60px;
+                height: 60px;
+            }
+
+            .patch-container {
+                padding: 25px;
+            }
+
+            .patch-section h3 {
+                font-size: 1.8em;
+            }
+
+            .patch-subsection h4 {
+                font-size: 1.2em;
+            }
+
+            .back-button {
+                position: relative;
+                top: 0;
+                left: 0;
+                margin-bottom: 20px;
+                align-self: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="/patch-notes" class="back-button">
+        <span>←</span>
+        Back to Patch Notes
+    </a>
+
+    <div class="header">
+        <img src="../../assets/images/logo.png" alt="Hiteria Village Logo">
+        <h1>Octavemas | 12/01/26</h1>
+        <p>Patch Notes</p>
+    </div>
+
+    <div class="content-container">
+        <div class="patch-container">
+            <div class="patch-date">Octave is getting its first major seasonal event, Octavemas! Take a look at what we have in store for you this holiday season!</div>
+                        <div class="patch-section">
+                <h3>Octavemas</h3>
+                
+                <div class="patch-subsection">
+                    <h4>Festive Treats!</h4>
+                                        <ul>
+                        <li>Octavemas | 20 Days of Octavemas Animated Trailer.
+                    </li>
+                    We released a trailer... did you see it? If not, take a look before reading through these small patch notes!
+ <br> 
+                <div class="video-container">
+                    <iframe width="560" height="315" src="https://youtube.com/embed/zbmqgse3TYg?si=wagUK1GbVdpEcv5m" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>                                          
+                </div>
+ <br> 
+                    <li>Santanox is giving out some wondrous gifts!
+                    </li>
+                    This holiday season, Santanox is here to spread the christmas joy across the land of hiteria! Each day of the event, Santanox will have a new present for you to claim in the "Event" tab! Don't log in that day? That's ok. Santanox forgives everyone! Your gift will be waiting there for when you next hop on! You might be thinking, "isn't it 20 days of Octavemas?" You'd be right, but Santanox is just so generous he provided 5 extra bonus gifts for all Octavians!
+                    <ul>
+                 <img src="../../assets/images/calendar.png" alt="New Interface" class="patch-image">
+                <div class="patch-image-caption">The new Octavemas calendar menu!</div>                                            
+                        <li>New Areas to explore!?
+                    </li>
+                    New to the spawn area of Hiteria Village, you can now relax over at Santanox's cabin! It's pretty warm and cozy! Keep an eye out for more throughout the event, perhaps a certain stage will be receiving a new look sometime soon?
+                    <ul>
+                 <img src="../../assets/images/cabin.gif" alt="New Interface" class="patch-image">
+                <div class="patch-image-caption">Santanox's Cabin</div>                
+
+                 <h3>New Tracks...?</h3>
+                
+                    Santanox gave us a list, yes he checked it twice, of his favorite music! To honor his geneorsity this Octavemas, we will be looking into his list to bring you all some holiday tracks to enjoy! Maybe Santanox also has some tracks to give out sometime later down the line... 
+
+            <div class="patch-section">
+                <h3></h3>
+                
+                <div class="patch-subsection">
+                    <h4>The team has been hard at work recently and we're excited for you all to see what's to come! Enjoy this Octavemas!</h4>                                                                                         
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
