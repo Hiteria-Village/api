@@ -6,5 +6,9 @@
   {
     "type": "annual",
     "enddate": "2099-01-01T16:00:00.004Z"
+  },
+  {
+    "type": "christmas",
+    "enddate": "2027-01-05T16:00:00.004Z"    
   }
 ]
