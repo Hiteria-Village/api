@@ -480,10 +480,10 @@
       "visualOverride": null
     }, 
     "music_bundle_49": {
-      "name": "??? | ??? ???",
-      "description": "Wouldn't you like to know.",
-      "basePrice": 4500,
-      "items": ["???_??", "???_??", "???_??", "???_??", "???_??", "???_??", "???_??", "???_??", "???_??"],
+      "name": "Dark World | Cosmetic Pack",
+      "description": "",
+      "basePrice": 5000,
+      "items": ["mid_24", "mid_20", "mid_21", "mid_23", "mid_22", "mid_19", "sid_204", "sid_139", "nid_09"],
       "discount": 30,
       "ifOwned1": 40,
       "ifOwned2": 60,

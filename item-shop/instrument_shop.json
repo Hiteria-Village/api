@@ -1,10 +1,82 @@
 [
   {
     "type": "BUNDLE",
+    "bundleId": "music_bundle_49",
+    "layout": "TALL_RECTANGLE",
+    "isNew": true      
+  },
+  {    
+    "type": "BUNDLE",
     "bundleId": "music_bundle_39",
     "layout": "TALL_RECTANGLE"  
   },
   {
+    "itemId": "mid_24",
+    "count": 1,
+    "name": "Mikerophone",
+    "description": "Don't get lippy with me, dice boy.",
+    "cost": 1000,
+    "layout": "NORMAL",
+    "type": "instrument",
+    "buyType": "GEMS",
+    "isNew": true
+  },
+  {
+    "itemId": "mid_20",
+    "count": 1,
+    "name": "Lightner's Guitar",
+    "description": "The Cage's Guitar.",
+    "cost": 1000,
+    "layout": "NORMAL",
+    "type": "instrument",
+    "buyType": "GEMS",
+    "isNew": true 
+  },
+  {
+    "itemId": "mid_21",
+    "count": 1,
+    "name": "Lost Girl's Guitar",
+    "description": "Find Her.",
+    "cost": 1000,
+    "layout": "NORMAL",
+    "type": "instrument",
+    "buyType": "GEMS",
+    "isNew": true
+  },
+  {
+    "itemId": "mid_23",
+    "count": 1,
+    "name": "K_Keytar",
+    "description": "When i get happy, I play like this!",
+    "cost": 1000,
+    "layout": "NORMAL",
+    "type": "instrument",
+    "buyType": "GEMS",
+    "isNew": true
+  },
+  {
+    "itemId": "mid_22",
+    "count": 1,
+    "name": "Roaring Bass",
+    "description": "A darkened bass created with blackened knife.",
+    "cost": 1000,
+    "layout": "NORMAL",
+    "type": "instrument",
+    "buyType": "GEMS",
+    "isNew": true
+  },
+  {
+    "itemId": "mid_19",
+    "count": 1,
+    "name": "Lightners Drumkit",
+    "description": "The Girl's Drumkit.",
+    "cost": 1000,
+    "layout": "NORMAL",
+    "type": "instrument",
+    "buyType": "GEMS",
+    "isNew": true                         
+  },
+  {    
     "itemId": "mid_05",
     "count": 1,
     "name": "Friend Drums",
@@ -163,5 +235,6 @@
     "type": "instrument",
     "layout": "NORMAL",
     "buyType": "GEMS"
+
   }
 ]

@@ -9856,5 +9856,54 @@
       "drums": ""
     },
     "charter": "its11"    
+  },
+  "flowerman": {
+    "title": "Flower Man",
+    "artist": "Toby Fox, Camellia",
+    "releaseYear": 2026,
+    "cover": "flowerman.png",
+    "bpm": 160,
+    "key": "F♯ minor",
+    "duration": "3m 15s",
+    "album": "DELTARUNE Chapter 5 (Original Game Soundtrack)",
+    "genre": "Rock/Metal",
+    "rating": "Everyone",
+    "difficulties": {
+      "vocals": 3,
+      "lead": 3,
+      "bass": 5,
+      "drums": 6,
+      "plastic-bass": -1,
+      "plastic-drums": -1,
+      "plastic-guitar": -1
+    },
+    "createdAt": "2026-12-01T00:00:00.000Z",
+    "lastFeatured": "2026-12-01T00:00:00.000Z",
+    "complete": "100%",
+    "spotify": "3ledoLy9Koeieu3o6kjFMh",
+    "videoUrl": "flowerman.mp4",
+    "videoPosition": 50,
+    "loading_phrase": "oct_sid_204.png",
+    "rank": true,
+    "previewUrl": "/api/assets/audio/flowerman.mp3",
+    "shop": false,
+    "sid": "sid_204",
+    "modalShadowColors": {
+      "default": {
+        "color1": "#8a2be2",
+        "color2": "#4b0082"
+      },
+      "hover": {
+        "color1": "#4b0082",
+        "color2": "#8a2be2"
+      }
+    },
+    "youtubeLinks": {
+      "vocals": "",
+      "lead": "",
+      "bass": "",
+      "drums": ""
+    },
+    "charter": "Mechaclank"
   }
 }

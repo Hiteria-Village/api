@@ -1,6 +1,12 @@
 {
   "items": [
     {
+      "title": "Flower Man | New Track!",
+      "description": "Flower Man by Toby Fox & Camellia is available in-game in both the shop and on rotation right now!",
+      "imageUrl": "https://raw.githubusercontent.com/Hiteria-Village/api/main/api/news/octave_shock_drop_fm.png",
+      "tabActiveTime": 	 1796320800     
+    },
+    {       
       "title": "Octavemas Is Here!",
       "description": "Press E to open the side-menu and click the Event button to open your Octavemas event tab! Check out some nice rewards provided by Santanox and his little elves!",
       "imageUrl": "https://raw.githubusercontent.com/Hiteria-Village/api/main/api/news/octavemas.png",
