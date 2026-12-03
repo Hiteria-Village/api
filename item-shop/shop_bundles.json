@@ -483,7 +483,7 @@
       "name": "Dark World | Cosmetic Pack",
       "description": "",
       "basePrice": 5000,
-      "items": ["mid_24", "mid_20", "mid_21", "mid_23", "mid_22", "mid_19", "sid_204", "sid_139", "nid_09"],
+      "items": ["mid_24", "mid_20", "mid_21", "mid_23", "mid_22", "mid_19", "sid_204", "sid_139"],
       "discount": 30,
       "ifOwned1": 40,
       "ifOwned2": 60,
