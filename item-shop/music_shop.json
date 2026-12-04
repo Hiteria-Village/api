@@ -1,5 +1,17 @@
 [
    {
+    "itemRef": "sid_199",
+    "cost": 500,
+    "layout": "SMALL",
+    "isNew": true
+   },
+   { 
+    "itemRef": "sid_193",
+    "cost": 500,
+    "layout": "SMALL",
+    "isNew": true
+   },
+   { 
     "itemRef": "sid_204",
     "cost": 500,
     "layout": "SMALL",
