@@ -1,0 +1,55 @@
+{
+  "tabs": [
+    {
+      "id": "best_sellers",
+      "name": "Best Sellers",
+      "sections": [
+        "best_sellers"
+      ]
+    },
+    {
+      "id": "event",
+      "name": "Event",
+      "sections": [
+        "event"
+      ]
+    },
+    {
+      "id": "featured",
+      "name": "Featured",
+      "sections": [
+        "featured",
+        "permanent"
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "sections": [
+        "music",
+        "musicbundles"
+      ]
+    },
+    {
+      "id": "coin_shop",
+      "name": "Coin Shop",
+      "sections": [
+        "coin_shop"
+      ]
+    },
+    {
+      "id": "instrument_shop",
+      "name": "Instrument Shop",
+      "sections": [
+        "instrument_shop"
+      ]
+    },
+    {
+      "id": "emote_shop",
+      "name": "Emote Shop",
+      "sections": [
+        "emote_shop"
+      ]
+    }
+  ]
+}
