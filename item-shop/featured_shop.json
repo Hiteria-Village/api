@@ -1,6 +1,12 @@
 [
   {
     "type": "BUNDLE",
+    "bundleId": "music_bundle_48",
+    "layout": "TALL_RECTANGLE",
+    "isNew": true      
+  },
+  {    
+    "type": "BUNDLE",
     "bundleId": "music_bundle_49",
     "layout": "TALL_RECTANGLE",
     "isNew": true      
