@@ -1,0 +1,109 @@
+[00:03.83]{agent:v1}Back it up, subwoofers in the trunk, and the
+<Back:3.833:4.119|it:4.119:4.332|up,:4.332:4.772|subwoofers:4.772:5.612|in:5.612:5.905|the:5.905:6.065|trunk,:6.065:6.505|and:6.505:6.732|the:6.732:6.941>
+[00:07.31]{agent:v1}Gemstones in the teeth going dumb, and the
+<Gemstones:7.311:8.286|in:8.286:8.469|the:8.469:8.656|teeth:8.656:9.109|going:9.109:9.536|dumb,:9.536:9.922|and:9.922:10.149|the:10.149:10.44>
+[00:10.69]{agent:v1}Light the cigarette with the propane
+<Light:10.692:10.974|the:10.974:11.228|cigarette:11.228:12.111|with:12.111:12.297|the:12.297:12.511|propane:12.511:13.799>
+[00:14.17]{agent:v1}Honda Civic doing donuts in the rain
+<Honda:14.172:14.688|Civic:14.688:15.091|doing:15.091:15.584|donuts:15.584:16.024|in:16.024:16.197|the:16.197:16.464|rain:16.464:17.324>
+[00:17.64]{agent:v1}Back it up, subwoofers in the trunk, and the
+<Back:17.642:17.928|it:17.928:18.141|up,:18.141:18.541|subwoofers:18.541:19.461|in:19.461:19.714|the:19.714:19.914|trunk,:19.914:20.119|and:20.354:20.541|the:20.541:20.79>
+[00:21.08]{agent:v1}Gemstones in the teeth going dumb, and the
+<Gemstones:21.082:22.057|in:22.057:22.24|the:22.24:22.467|teeth:22.467:22.84|going:22.84:23.267|dumb,:23.267:23.733|and:23.733:23.92|the:23.92:24.171>
+[00:24.53]{agent:v1}Light the cigarette with the propane
+<Light:24.527:24.849|the:24.849:25.023|cigarette:25.023:25.946|with:25.946:26.132|the:26.132:26.386|propane:26.386:27.594>
+[00:28.01]{agent:v1}Honda Civic doing donuts in the rain
+<Honda:28.007:28.523|Civic:28.523:29.006|doing:29.006:29.459|donuts:29.459:29.899|in:29.899:30.112|the:30.112:30.299|rain:30.299:31.199>
+[00:30.93]{agent:v1}She shares a room with her younger brother
+<She:30.926:31.477|shares:31.477:31.704|a:31.704:32.011|room:32.011:32.371|with:32.371:32.651|her:32.651:32.864|younger:32.864:33.704|brother:33.704:34.483>
+[00:34.49]{agent:v1}Clothes secondhand from her best friend's mother
+<Clothes:34.49:34.957|secondhand:34.957:35.855|from:35.855:36.082|her:36.082:36.262|best:36.262:36.69|friend's:36.69:37.175|mother:37.175:37.962>
+[00:37.96]{agent:v1}Cut 'em all up, yeah, she got her own style
+<Cut:37.962:38.229|'em:38.229:38.508|all:38.508:38.935|up,:38.935:39.271|yeah,:39.271:39.538|she:39.538:39.751|got:39.751:39.951|her:39.951:40.165|own:40.165:40.525|style:40.525:41.074>
+[00:41.20]{agent:v1}Madonna on the wall next to Destiny's Child
+<Madonna:41.2:41.862|on:41.862:42.03|the:42.03:42.29|wall:42.29:42.714|next:42.714:42.962|to:42.962:43.136|Destiny's:43.136:43.95|Child:43.95:44.73>
+[00:45.10]{agent:v1}And she's all that
+<And:45.097:45.314|she's:45.314:45.607|all:45.607:46.284|that:46.284:47.218>
+[00:47.66]{agent:v1}'Cause she knows she's beautiful
+<'Cause:47.658:47.899|she:47.899:48.216|knows:48.216:48.759|she's:48.759:48.986|beautiful:48.986:50.138>
+[00:50.14]{agent:v1}
+[00:52.01]{agent:v1}And she's taught that
+<And:52.013:52.2|she's:52.2:52.512|taught:52.512:53.139|that:53.139:54.239>
+[00:54.74]{agent:v1}Her dreams don't live at home
+<Her:54.739:55.056|dreams:55.056:55.712|don't:55.712:55.939|live:55.939:56.112|at:56.112:56.379|home:56.379:57.106>
+[00:57.28]{agent:v1}Maybe tonight
+<Maybe:57.283:58.285|tonight:58.285:60.229>
+[01:00.39]{agent:v1}We don't gotta run away
+<We:60.389:60.7|don't:60.7:60.892|gotta:60.892:61.372|run:61.372:61.785|away:61.785:63.922>
+[01:04.27]{agent:v1}It's all a lie
+<It's:64.269:64.849|all:64.849:65.262|a:65.262:65.401|lie:65.401:67.059>
+[01:07.06]{agent:v1}The baddest bitches ain't in L.A.
+<The:67.059:67.43|baddest:67.43:67.776|bitches:67.776:68.262|ain't:68.262:68.416|in:68.416:68.683|L.A.:68.683:70.88>
+[01:11.19]{agent:v1}Enjoy the ride
+<Enjoy:71.194:72.038|the:72.038:72.305|ride:72.305:73.991>
+[01:13.99]{agent:v1}I know that you might wanna escape
+<I:73.991:74.288|know:74.288:74.488|that:74.488:74.714|you:74.714:74.928|might:74.928:75.114|wanna:75.114:75.609|escape:75.609:77.984>
+[01:18.12]{agent:v1}It's all a lie
+<It's:78.124:78.64|all:78.64:79.114|a:79.114:79.242|lie:79.242:80.856>
+[01:21.00]{agent:v1}The baddest bitches ain't in L.A.
+<The:80.996:81.213|baddest:81.213:81.594|bitches:81.594:82.064|ain't:82.064:82.26|in:82.26:82.436|L.A.:82.436:86.203>
+[01:26.69]{agent:v1}Back it up, subwoofers in the trunk, and the
+<Back:86.686:87.123|it:87.123:87.293|up,:87.293:87.617|subwoofers:87.617:88.524|in:88.524:88.777|the:88.777:88.964|trunk,:88.964:89.337|and:89.337:89.591|the:89.591:89.827>
+[01:30.23]{agent:v1}Gemstones in the teeth going dumb, and the
+<Gemstones:90.227:91.162|in:91.162:91.385|the:91.385:91.612|teeth:91.612:91.985|going:91.985:92.412|dumb,:92.412:92.878|and:92.878:93.105|the:93.105:93.316>
+[01:33.65]{agent:v1}Light the cigarette with the propane
+<Light:93.654:93.896|the:93.896:94.15|cigarette:94.15:95.033|with:95.033:95.259|the:95.259:95.433|propane:95.433:96.681>
+[01:37.07]{agent:v1}Honda Civic doing donuts in the rain
+<Honda:97.07:97.546|Civic:97.546:98.029|doing:98.029:98.442|donuts:98.442:98.922|in:98.922:99.095|the:99.095:99.362|rain:99.362:100.182>
+[01:40.18]{agent:v1}All of the girls in them unknown cities
+<All:100.182:100.634|of:100.634:100.842|the:100.842:101.063|girls:101.063:101.475|in:101.475:101.665|them:101.665:101.967|unknown:101.967:102.688|cities:102.688:103.561>
+[01:43.56]{agent:v1}You're so unique and your face so pretty
+<You're:103.561:104.029|so:104.029:104.269|unique:104.269:104.895|and:104.895:105.122|your:105.122:105.375|face:105.375:105.735|so:105.735:106.175|pretty:106.175:106.894>
+[01:47.21]{agent:v1}Don't look like anyone
+<Don't:107.214:107.461|look:107.461:107.703|like:107.703:107.987|anyone:107.987:108.801>
+[01:48.96]{agent:v1}You're not just anyone
+<You're:108.957:109.231|not:109.231:109.458|just:109.458:109.711|anyone:109.711:110.323>
+[01:50.34]{agent:v1}I'd rather be a nobody than to be like everyone
+<I'd:110.341:110.525|rather:110.525:110.965|be:110.965:111.192|a:111.192:111.378|nobody:111.378:112.218|than:112.218:112.501|to:112.501:112.658|be:112.658:112.898|like:112.898:113.127|everyone:113.127:114.062>
+[01:54.17]{agent:v1}And you're all that
+<And:114.172:114.332|you're:114.332:114.603|all:114.603:115.264|that:115.264:116.412>
+[01:56.80]{agent:v1}'Cause you know you're beautiful
+<'Cause:116.799:117.022|you:117.022:117.252|know:117.252:117.852|you're:117.852:118.052|beautiful:118.052:119.241>
+[01:59.24]{agent:v1}
+[02:01.04]{agent:v1}And you're taught that
+<And:121.041:121.319|you're:121.319:121.586|taught:121.586:122.146|that:122.146:123.388>
+[02:03.85]{agent:v1}Your dreams don't live at home
+<Your:123.855:124.161|dreams:124.161:124.721|don't:124.721:124.948|live:124.948:125.174|at:125.174:125.388|home:125.388:126.028>
+[02:06.44]{agent:v1}Maybe tonight
+<Maybe:126.437:127.445|tonight:127.445:129.391>
+[02:09.46]{agent:v1}We don't gotta run away
+<We:129.464:129.83|don't:129.83:130.109|gotta:130.109:130.353|run:130.353:130.81|away:130.81:132.977>
+[02:13.37]{agent:v1}It's all a lie
+<It's:133.367:133.875|all:133.875:134.292|a:134.292:134.449|lie:134.449:135.993>
+[02:16.19]{agent:v1}The baddest bitches ain't in L.A.
+<The:136.193:136.456|baddest:136.456:136.882|bitches:136.882:137.309|ain't:137.309:137.509|in:137.509:137.709|L.A.:137.709:139.887>
+[02:20.25]{agent:v1}Enjoy the ride
+<Enjoy:140.247:141.159|the:141.159:141.439|ride:141.439:143.023>
+[02:23.08]{agent:v1}I know that you might wanna escape
+<I:143.079:143.324|know:143.324:143.511|that:143.511:143.778|you:143.778:143.978|might:143.978:144.231|wanna:144.231:144.658|escape:144.658:146.809>
+[02:27.16]{agent:v1}It's all a lie
+<It's:147.156:147.641|all:147.641:148.053|a:148.053:148.231|lie:148.231:149.879>
+[02:30.01]{agent:v1}The baddest bitches ain't in L.A.
+<The:150.012:150.237|baddest:150.237:150.695|bitches:150.695:151.147|ain't:151.147:151.436|in:151.436:151.59|L.A.:151.59:155.401>
+[02:35.80]{agent:v1}Back it up, subwoofers in the trunk, and the
+<Back:155.801:156.107|it:156.107:156.274|up,:156.274:156.617|subwoofers:156.617:157.657|in:157.657:157.857|the:157.857:158.057|trunk,:158.057:158.457|and:158.457:158.684|the:158.684:158.918>
+[02:39.28]{agent:v1}Gemstones in the teeth going dumb, and the
+<Gemstones:159.281:160.216|in:160.216:160.439|the:160.439:160.626|teeth:160.626:161.039|going:161.039:161.466|dumb,:161.466:161.892|and:161.892:162.119|the:162.119:162.37>
+[02:42.68]{agent:v1}Light the cigarette with the propane
+<Light:162.681:163.003|the:163.003:163.196|cigarette:163.196:164.049|with:164.049:164.289|the:164.289:164.476|propane:164.476:165.748>
+[02:46.14]{agent:v1}Honda Civic doing donuts in the rain
+<Honda:166.137:166.646|Civic:166.646:167.099|doing:167.099:167.473|donuts:167.473:167.989|in:167.989:168.162|the:168.162:168.429|rain:168.429:169.289>
+[02:47.89]{agent:v1}Maybe tonight
+<Maybe:167.893:168.782|tonight:168.782:170.639>
+[02:50.93]{agent:v1}We don't gotta run away
+<We:170.933:171.178|don't:171.178:171.364|gotta:171.364:171.818|run:171.818:172.315|away:172.315:174.502>
+[02:54.75]{agent:v1}It's all a lie
+<It's:174.755:175.197|all:175.197:175.679|a:175.679:175.939|lie:175.939:177.502>
+[02:57.66]{agent:v1}The baddest bitches ain't in L.A.
+<The:177.655:177.878|baddest:177.878:178.292|bitches:178.292:178.718|ain't:178.718:178.958|in:178.958:179.198|L.A.:179.198:183.22>
+[03:04.75]{agent:v1}

@@ -488,6 +488,16 @@
       "ifOwned1": 40,
       "ifOwned2": 60,
       "visualOverride": null      
+    }, 
+    "music_bundle_50": {
+      "name": "Week 44 | Music Pack",
+      "description": "The baddest bitches are in Octave",
+      "basePrice": 2000,
+      "items": ["sid_205", "sid_207", "sid_213", "sid_215"],
+      "discount": 30,
+      "ifOwned1": 40,
+      "ifOwned2": 60,
+      "visualOverride": null
     }
   }
 }
