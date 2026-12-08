@@ -10101,5 +10101,54 @@
       "drums": ""
     },
     "charter": "Mechaclank"
+  },
+  "snowdintown": {
+    "title": "Snowdin Town",
+    "artist": "Toby Fox",
+    "releaseYear": 2015,
+    "cover": "savetheworld.png",
+    "bpm": 102,
+    "key": "A♭ major",
+    "duration": "1m 20s",
+    "album": "UNDERTALE Soundtrack",
+    "genre": "Classical/Traditional",
+    "rating": "Everyone",
+    "difficulties": {
+      "vocals": 1,
+      "lead": 2,
+      "bass": 0,
+      "drums": 1,
+      "plastic-bass": -1,
+      "plastic-drums": -1,
+      "plastic-guitar": -1
+    },
+    "createdAt": "2026-12-08T00:00:00.000Z",
+    "lastFeatured": "2026-12-08T00:00:00.000Z",
+    "complete": "100%",
+    "spotify": "4DxnZI34Ogg86BHBjFp6gb",
+    "videoUrl": "snowdintown.mp4",
+    "videoPosition": 50,
+    "loading_phrase": "oct_sid_214.png",
+    "rank": true,
+    "previewUrl": "/api/assets/audio/snowdintown.mp3",
+    "shop": false,
+    "sid": "sid_214",
+    "modalShadowColors": {
+      "default": {
+        "color1": "#8a2be2",
+        "color2": "#4b0082"
+      },
+      "hover": {
+        "color1": "#4b0082",
+        "color2": "#8a2be2"
+      }
+    },
+    "youtubeLinks": {
+      "vocals": "",
+      "lead": "",
+      "bass": "",
+      "drums": ""
+    },
+    "charter": "Luna"
   }
 }
