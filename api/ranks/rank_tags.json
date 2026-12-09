@@ -420,7 +420,23 @@
     "displayName": "",
     "color": "#FFFFFF",
     "preview": "oct_S3Mastery.png",
-    "fade": "oct_S3Mastery_bg.png"    
+    "fade": "oct_S3Mastery_bg.png"
+  },
+  {
+    "id": "rank_117",
+    "name": "Happy Holidays",
+    "displayName": "",
+    "color": "#FFFFFF",
+    "preview": "oct_christmas_1.png",
+    "fade": "oct_christmas_1_bg.png"
+  },
+  {
+    "id": "rank_118",
+    "name": "???",
+    "displayName": "",
+    "color": "#FFFFFF",
+    "preview": "oct_christmas_2.png",
+    "fade": "oct_christmas_2_bg.png"            
   },
   {
     "id": "rank_1001",

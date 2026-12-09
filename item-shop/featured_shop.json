@@ -12,6 +12,18 @@
     "isNew": true      
   },
   {
+    "itemRef": "eid_15",
+    "cost": 500,
+    "layout": "SMALL",
+    "isNew": true
+  },
+  {     
+    "itemRef": "eid_13",
+    "cost": 300,
+    "layout": "SMALL",
+    "isNew": true
+  },
+  {    
     "itemRef": "sid_199",
     "cost": 500,
     "layout": "SMALL",

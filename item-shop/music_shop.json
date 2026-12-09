@@ -1,5 +1,17 @@
 [
    {
+    "itemRef": "sid_213",
+    "cost": 500,
+    "layout": "SMALL",
+    "isNew": true
+   },
+   {    
+    "itemRef": "sid_207",
+    "cost": 500,
+    "layout": "SMALL",
+    "isNew": true
+   },
+   {    
     "itemRef": "sid_199",
     "cost": 500,
     "layout": "SMALL",
@@ -32,14 +44,12 @@
    {
     "itemRef": "sid_195",
     "cost": 500,
-    "layout": "SMALL",
-    "isNew": true
+    "layout": "SMALL"
    },
    {
     "itemRef": "sid_190",
     "cost": 500,
-    "layout": "SMALL",
-    "isNew": true
+    "layout": "SMALL"
    },
    {
     "itemRef": "sid_201",
