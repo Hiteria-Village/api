@@ -10150,5 +10150,250 @@
       "drums": ""
     },
     "charter": "Luna"
+  },
+  "yourdoorwaslocked": {
+    "title": "Your Door Was Locked",
+    "artist": "Element Animation",
+    "releaseYear": 2014,
+    "cover": "yourdoorwaslocked.png",
+    "bpm": 135,
+    "key": "C♯ major",
+    "duration": "1m 57s",
+    "album": "Your Door Was Locked (Single)",
+    "genre": "Indie/Alternative",
+    "rating": "Everyone",
+    "difficulties": {
+      "vocals": 2,
+      "lead": 3,
+      "bass": 1,
+      "drums": 2,
+      "plastic-bass": -1,
+      "plastic-drums": -1,
+      "plastic-guitar": -1
+    },
+    "createdAt": "2026-12-18T00:00:00.000Z",
+    "lastFeatured": "2026-12-18T00:00:00.000Z",
+    "complete": "100%",
+    "spotify": "",
+    "videoUrl": "yourdoorwaslocked.mp4",
+    "videoPosition": 50,
+    "loading_phrase": "oct_sid_189.png",
+    "rank": true,
+    "previewUrl": "/api/assets/audio/yourdoorwaslocked.mp3",
+    "shop": false,
+    "sid": "sid_189",
+    "modalShadowColors": {
+      "default": {
+        "color1": "#8a2be2",
+        "color2": "#4b0082"
+      },
+      "hover": {
+        "color1": "#4b0082",
+        "color2": "#8a2be2"
+      }
+    },
+    "youtubeLinks": {
+      "vocals": "",
+      "lead": "",
+      "bass": "",
+      "drums": ""
+    },
+    "charter": "Mechaclank"
+  },
+  "snowhalation": {
+    "title": "Snow Halation",
+    "artist": "μ's",
+    "releaseYear": 2010,
+    "cover": "snowhalation.png",
+    "bpm": 173,
+    "key": "A Major",
+    "duration": "4m 13s",
+    "album": "μ's Best Album Best Live! Collection",
+    "genre": "Pop",
+    "rating": "Everyone",
+    "difficulties": {
+      "vocals": 2,
+      "lead": 3,
+      "bass": 3,
+      "drums": 3,
+      "plastic-bass": -1,
+      "plastic-drums": -1,
+      "plastic-guitar": -1
+    },
+    "createdAt": "2026-12-18T00:00:00.000Z",
+    "lastFeatured": "2026-12-18T00:00:00.000Z",
+    "complete": "100%",
+    "spotify": "",
+    "videoUrl": "snowhalation.mp4",
+    "videoPosition": 50,
+    "loading_phrase": "oct_sid_197.png",
+    "rank": true,
+    "previewUrl": "/api/assets/audio/snowhalation.mp3",
+    "shop": false,
+    "sid": "sid_197",
+    "modalShadowColors": {
+      "default": {
+        "color1": "#8a2be2",
+        "color2": "#4b0082"
+      },
+      "hover": {
+        "color1": "#4b0082",
+        "color2": "#8a2be2"
+      }
+    },
+    "youtubeLinks": {
+      "vocals": "",
+      "lead": "",
+      "bass": "",
+      "drums": ""
+    },
+    "charter": "Mechaclank"
+  },
+  "lastchristmas": {
+    "title": "Last Christmas",
+    "artist": "Wham!",
+    "releaseYear": 1984,
+    "cover": "lastchristmas.png",
+    "bpm": 107,
+    "key": "D Major",
+    "duration": "4m 27s",
+    "album": "Music from the Edge of Heaven",
+    "genre": "Pop",
+    "rating": "Everyone",
+    "difficulties": {
+      "vocals": 2,
+      "lead": 2,
+      "bass": 2,
+      "drums": 3,
+      "plastic-bass": -1,
+      "plastic-drums": -1,
+      "plastic-guitar": -1
+    },
+    "createdAt": "2026-12-18T00:00:00.000Z",
+    "lastFeatured": "2026-12-18T00:00:00.000Z",
+    "complete": "100%",
+    "spotify": "",
+    "videoUrl": "lastchristmas.mp4",
+    "videoPosition": 50,
+    "loading_phrase": "oct_sid_211.png",
+    "rank": true,
+    "previewUrl": "/api/assets/audio/lastchristmas.mp3",
+    "shop": false,
+    "sid": "sid_211",
+    "modalShadowColors": {
+      "default": {
+        "color1": "#8a2be2",
+        "color2": "#4b0082"
+      },
+      "hover": {
+        "color1": "#4b0082",
+        "color2": "#8a2be2"
+      }
+    },
+    "youtubeLinks": {
+      "vocals": "",
+      "lead": "",
+      "bass": "",
+      "drums": ""
+    },
+    "charter": "Luna"
+  },
+  "santatellme": {
+    "title": "Santa Tell Me",
+    "artist": "Ariana Grande",
+    "releaseYear": 2014,
+    "cover": "santatellme.png",
+    "bpm": 96,
+    "key": "G Major",
+    "duration": "3m 28s",
+    "album": "Santa Tell Me (Single)",
+    "genre": "Pop",
+    "rating": "Everyone",
+    "difficulties": {
+      "vocals": 2,
+      "lead": 2,
+      "bass": 1,
+      "drums": 3,
+      "plastic-bass": -1,
+      "plastic-drums": -1,
+      "plastic-guitar": -1
+    },
+    "createdAt": "2026-12-18T00:00:00.000Z",
+    "lastFeatured": "2026-12-18T00:00:00.000Z",
+    "complete": "100%",
+    "spotify": "",
+    "videoUrl": "santatellme.mp4",
+    "videoPosition": 50,
+    "loading_phrase": "oct_sid_212.png",
+    "rank": true,
+    "previewUrl": "/api/assets/audio/santatellme.mp3",
+    "shop": false,
+    "sid": "sid_212",
+    "modalShadowColors": {
+      "default": {
+        "color1": "#8a2be2",
+        "color2": "#4b0082"
+      },
+      "hover": {
+        "color1": "#4b0082",
+        "color2": "#8a2be2"
+      }
+    },
+    "youtubeLinks": {
+      "vocals": "",
+      "lead": "",
+      "bass": "",
+      "drums": ""
+    },
+    "charter": "Luna"
+  },
+  "grandmagotrunoverbyareindeer": {
+    "title": "Grandma Got Run over by a Reindeer",
+    "artist": "Elmo & Patsy",
+    "releaseYear": 1984,
+    "cover": "grandmagotrunoverbyareindeer.png",
+    "bpm": 110,
+    "key": "E Major",
+    "duration": "3m 32s",
+    "album": "Grandma Got Run Over By A Reindeer",
+    "genre": "Country/Folk",
+    "rating": "Everyone",
+    "difficulties": {
+      "vocals": 3,
+      "lead": 3,
+      "bass": 2,
+      "drums": 4,
+      "plastic-bass": -1,
+      "plastic-drums": -1,
+      "plastic-guitar": -1
+    },
+    "createdAt": "2026-12-12T00:00:00.000Z",
+    "lastFeatured": "2026-12-12T00:00:00.000Z",
+    "complete": "100%",
+    "spotify": "",
+    "videoUrl": "grandmagotrunoverbyareindeer.mp4",
+    "videoPosition": 50,
+    "loading_phrase": "oct_sid_206.png",
+    "rank": true,
+    "previewUrl": "/api/assets/audio/grandmagotrunoverbyareindeer.mp3",
+    "shop": false,
+    "sid": "sid_206",
+    "modalShadowColors": {
+      "default": {
+        "color1": "#8a2be2",
+        "color2": "#4b0082"
+      },
+      "hover": {
+        "color1": "#4b0082",
+        "color2": "#8a2be2"
+      }
+    },
+    "youtubeLinks": {
+      "vocals": "",
+      "lead": "",
+      "bass": "",
+      "drums": ""
+    },
+    "charter": "Equinox"
   }
 }

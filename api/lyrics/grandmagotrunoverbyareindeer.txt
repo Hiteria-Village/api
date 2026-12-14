@@ -1,0 +1,106 @@
+[00:08.98]{agent:v1}Grandma got run over by a reindeer
+<Grandma:8.983:9.687|got:9.687:9.926|run:9.926:10.105|over:10.105:10.747|by:10.747:11.109|a:11.109:11.234|reindeer:11.234:12.421>
+[00:13.36]{agent:v1}Walking home from our house Christmas Eve
+<Walking:13.361:13.767|home:13.767:14.156|from:14.156:14.322|our:14.322:14.672|house:14.672:15.07|Christmas:15.07:15.548|Eve:15.548:16.461>
+[00:17.66]{agent:v1}You can say there's no such thing as Santa
+<You:17.662:17.987|can:17.987:18.23|say:18.23:18.593|there's:18.593:18.925|no:18.925:19.169|such:19.169:19.359|thing:19.359:19.746|as:19.746:20.026|Santa:20.026:21.237>
+[00:21.90]{agent:v1}But as for me and Grandpa, we believe
+<But:21.895:22.075|as:22.075:22.515|for:22.515:22.682|me:22.682:22.9|and:22.9:23.069|Grandpa,:23.069:23.912|we:23.912:24.096|believe:24.096:25.394>
+[00:25.39]{agent:v1}
+[00:27.05]{agent:v1}She'd been drinking too much eggnog
+<She'd:27.05:27.416|been:27.416:27.754|drinking:27.754:28.344|too:28.344:28.444|much:28.444:28.606|eggnog:28.606:29.965>
+[00:31.36]{agent:v1}And we begged her not to go
+<And:31.363:31.699|we:31.699:31.995|begged:31.995:32.283|her:32.283:32.572|not:32.572:32.876|to:32.876:32.967|go:32.967:33.569>
+[00:33.57]{agent:v1}
+[00:35.50]{agent:v1}But she forgot her medication
+<But:35.502:35.821|she:35.821:36.146|forgot:36.146:36.546|her:36.546:36.743|medication:36.743:38.439>
+[00:38.91]{agent:v1}And she staggered out the door into the snow
+<And:38.912:39.177|she:39.177:39.449|staggered:39.449:40.169|out:40.169:40.415|the:40.415:40.579|door:40.579:40.99|into:40.99:41.448|the:41.448:41.561|snow:41.561:42.36>
+[00:42.36]{agent:v1}
+[00:44.41]{agent:v1}When we found her Christmas morning
+<When:44.411:44.663|we:44.663:44.764|found:44.764:45.186|her:45.186:45.325|Christmas:45.325:46.033|morning:46.033:47.255>
+[00:48.72]{agent:v1}At the scene of the attack
+<At:48.724:49.013|the:49.013:49.132|scene:49.132:49.648|of:49.648:49.757|the:49.757:50.06|attack:50.06:51.052>
+[00:51.05]{agent:v1}
+[00:53.04]{agent:v1}She had hoof prints on her forehead
+<She:53.04:53.18|had:53.18:53.571|hoof:53.571:53.912|prints:53.912:54.309|on:54.309:54.511|her:54.511:54.667|forehead:54.667:56.059>
+[00:56.37]{agent:v1}And incriminating claws marks on her back
+<And:56.368:56.675|incriminating:56.675:57.952|claws:57.952:58.37|marks:58.37:58.828|on:58.828:59.029|her:59.029:59.168|back:59.168:59.817>
+[01:01.19]{agent:v1}Grandma got run over by a reindeer
+<Grandma:61.187:61.784|got:61.784:62.069|run:62.069:62.276|over:62.276:62.89|by:62.89:63.215|a:63.215:63.366|reindeer:63.366:64.701>
+[01:05.63]{agent:v1}Walking home from our house Christmas Eve
+<Walking:65.63:66.167|home:66.167:66.59|from:66.59:66.756|our:66.756:67.119|house:67.119:67.543|Christmas:67.543:67.971|Eve:67.971:68.911>
+[01:09.99]{agent:v1}You can say there's no such thing as Santa
+<You:69.99:70.154|can:70.154:70.338|say:70.338:70.773|there's:70.773:71.076|no:71.076:71.314|such:71.314:71.705|thing:71.705:71.979|as:71.979:72.151|Santa:72.151:73.328>
+[01:14.25]{agent:v1}But as for me and Grandpa, we believe
+<But:74.247:74.393|as:74.393:74.879|for:74.879:75.052|me:75.052:75.254|and:75.254:75.468|Grandpa,:75.468:76.343|we:76.343:76.539|believe:76.539:77.759>
+[01:17.76]{agent:v1}
+[01:19.36]{agent:v1}Now we're all so proud of Grandpa
+<Now:79.364:79.735|we're:79.735:80.021|all:80.021:80.288|so:80.288:80.597|proud:80.597:81.122|of:81.122:81.353|Grandpa:81.353:82.632>
+[01:23.85]{agent:v1}He's been taking this so well
+<He's:83.853:84.206|been:84.206:84.515|taking:84.515:84.931|this:84.931:85.088|so:85.088:85.409|well:85.409:86.547>
+[01:26.55]{agent:v1}
+[01:28.12]{agent:v1}See him in there watching football
+<See:88.116:88.481|him:88.481:88.701|in:88.701:88.974|there:88.974:89.296|watching:89.296:89.868|football:89.868:91.286>
+[01:31.48]{agent:v1}Drinking beer and playing cards with cousin Mel
+<Drinking:91.485:92.036|beer:92.036:92.397|and:92.397:92.617|playing:92.617:92.916|cards:92.916:93.273|with:93.273:93.599|cousin:93.599:94.128|Mel:94.128:95.061>
+[01:35.06]{agent:v1}
+[01:36.81]{agent:v1}It's not Christmas without Grandma
+<It's:96.811:97.11|not:97.11:97.483|Christmas:97.483:97.991|without:97.991:98.502|Grandma:98.502:99.765>
+[01:41.15]{agent:v1}All the family's dressed in black
+<All:101.152:101.387|the:101.387:101.5|family's:101.5:102.242|dressed:102.242:102.564|in:102.564:102.79|black:102.79:103.548>
+[01:43.55]{agent:v1}
+[01:45.52]{agent:v1}And we just can't help but wonder
+<And:105.521:105.814|we:105.814:106.052|just:106.052:106.373|can't:106.373:106.711|help:106.711:106.991|but:106.991:107.223|wonder:107.223:108.251>
+[01:48.74]{agent:v1}Should we open up her gifts or send them back
+<Should:108.736:109.108|we:109.108:109.248|open:109.248:109.62|up:109.62:109.975|her:109.975:110.179|gifts:110.179:110.695|or:110.695:110.939|send:110.939:111.274|them:111.274:111.617|back:111.617:112.148>
+[01:52.15]{agent:v1}Send 'em back
+<Send:112.148:112.339|'em:112.339:112.712|back:112.712:113.264>
+[01:53.68]{agent:v1}Grandma got run over by a reindeer
+<Grandma:113.683:114.347|got:114.347:114.66|run:114.66:114.793|over:114.793:115.475|by:115.475:115.769|a:115.769:115.963|reindeer:115.963:117.092>
+[01:58.07]{agent:v1}Walking home from our house Christmas Eve
+<Walking:118.073:118.479|home:118.479:118.884|from:118.884:119.033|our:119.033:119.441|house:119.441:119.74|Christmas:119.74:120.34|Eve:120.34:121.231>
+[02:02.43]{agent:v1}You can say there's no such thing as Santa
+<You:122.426:122.751|can:122.751:122.989|say:122.989:123.369|there's:123.369:123.707|no:123.707:123.939|such:123.939:124.284|thing:124.284:124.546|as:124.546:124.712|Santa:124.712:125.782>
+[02:06.55]{agent:v1}But as for me and Grandpa, we believe
+<But:126.55:126.754|as:126.754:127.236|for:127.236:127.396|me:127.396:127.575|and:127.575:127.835|Grandpa,:127.835:128.68|we:128.68:128.824|believe:128.824:130.271>
+[02:10.27]{agent:v1}
+[02:11.82]{agent:v1}Now the goose is on the table
+<Now:131.818:132.29|the:132.29:132.635|goose:132.635:133.105|is:133.105:133.271|on:133.271:133.411|the:133.411:133.539|table:133.539:134.998>
+[02:15.00]{agent:v1}
+[02:16.51]{agent:v1}And the pudding made of fig, oh
+<And:136.506:136.662|the:136.662:136.924|pudding:136.924:137.422|made:137.422:137.596|of:137.596:137.888|fig,:137.888:138.838|oh:138.838:139.932>
+[02:20.71]{agent:v1}And the blue and silver candles
+<And:140.705:141.076|the:141.076:141.137|blue:141.137:141.5|and:141.5:141.714|silver:141.714:142.61|candles:142.61:144.066>
+[02:24.12]{agent:v1}That would just have matched the hair in Grandma's wig
+<That:144.123:144.309|would:144.309:144.511|just:144.511:144.779|have:144.779:145.039|matched:145.039:145.332|the:145.332:145.539|hair:145.539:145.951|in:145.951:146.181|Grandma's:146.181:146.836|wig:146.836:147.459>
+[02:27.46]{agent:v1}
+[02:29.30]{agent:v1}I've warned all my friends and neighbors
+<I've:149.3:149.552|warned:149.552:149.891|all:149.891:150.154|my:150.154:150.45|friends:150.45:150.767|and:150.767:151.033|neighbors:151.033:152.461>
+[02:33.79]{agent:v1}Better watch out for yourselves
+<Better:153.789:154.201|watch:154.201:154.616|out:154.616:154.979|for:154.979:155.247|yourselves:155.247:156.447>
+[02:37.93]{agent:v1}They should never give a license
+<They:157.927:158.24|should:158.24:158.763|never:158.763:159.261|give:159.261:159.501|a:159.501:159.691|license:159.691:160.957>
+[02:41.41]{agent:v1}To a man who drives a sleigh and plays with elves
+<To:161.405:161.637|a:161.637:161.869|man:161.869:162.281|who:162.281:162.541|drives:162.541:162.876|a:162.876:163.023|sleigh:163.023:163.471|and:163.471:163.815|plays:163.815:164.239|with:164.239:164.381|elves:164.381:165.17>
+[02:46.32]{agent:v1}Grandma got run over by a reindeer
+<Grandma:166.322:166.902|got:166.902:167.228|run:167.228:167.4|over:167.4:168.015|by:168.015:168.399|a:168.399:168.573|reindeer:168.573:169.83>
+[02:50.78]{agent:v1}Walking home from our house Christmas Eve
+<Walking:170.781:171.3|home:171.3:171.693|from:171.693:171.819|our:171.819:172.188|house:172.188:172.504|Christmas:172.504:173.127|Eve:173.127:173.946>
+[02:54.99]{agent:v1}And you can say there's no such thing as Santa
+<And:174.987:175.167|you:175.167:175.411|can:175.411:175.6|say:175.6:176.016|there's:176.016:176.308|no:176.308:176.528|such:176.528:176.839|thing:176.839:177.141|as:177.141:177.267|Santa:177.267:178.55>
+[02:59.23]{agent:v1}But as for me and Grandpa, we believe
+<But:179.232:179.613|as:179.613:180.031|for:180.031:180.197|me:180.197:180.388|and:180.388:180.66|Grandpa,:180.66:181.423|we:181.423:181.523|believe:181.523:182.781>
+[03:02.79]{agent:v1}Sing it, Grandpa
+<Sing:182.791:183.048|it,:183.048:183.362|Grandpa:183.362:184.788>
+[03:03.94]{agent:v1}Grandma got run over by a reindeer
+<Grandma:183.944:184.453|got:184.453:184.743|run:184.743:184.911|over:184.911:185.548|by:185.548:185.903|a:185.903:186.024|reindeer:186.024:187.323>
+[03:08.19]{agent:v1}Walking home from our house Christmas Eve
+<Walking:188.193:188.772|home:188.772:189.164|from:189.164:189.331|our:189.331:189.674|house:189.674:190.045|Christmas:190.045:190.516|Eve:190.516:191.412>
+[03:12.55]{agent:v1}You can say there's no such thing as Santa
+<You:192.553:192.805|can:192.805:193.019|say:193.019:193.523|there's:193.523:193.814|no:193.814:194.04|such:194.04:194.391|thing:194.391:194.653|as:194.653:194.814|Santa:194.814:196.028>
+[03:16.84]{agent:v1}But as for me and Grandpa, we believe
+<But:196.845:197.172|as:197.172:197.555|for:197.555:197.743|me:197.743:197.803|and:197.803:197.903|Grandpa,:197.903:198.677|we:198.677:198.933|believe:198.933:203.724>
+[03:23.72]{agent:v1}
+[03:26.42]{agent:v1}Merry Christmas
+<Merry:206.416:206.723|Christmas:206.723:207.502>

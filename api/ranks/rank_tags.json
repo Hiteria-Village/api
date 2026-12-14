@@ -1865,5 +1865,40 @@
     "displayName": "",
     "color": "#FFFFFF",
     "preview": "oct_sid_214.png"
+  },
+  {
+    "id": "rank_1189",
+    "name": "Your Door Was Locked",
+    "displayName": "",
+    "color": "#FFFFFF",
+    "preview": "oct_sid_189.png"
+  },
+  {
+    "id": "rank_1197",
+    "name": "Snow Halation",
+    "displayName": "",
+    "color": "#FFFFFF",
+    "preview": "oct_sid_197.png"
+  },
+  {
+    "id": "rank_1211",
+    "name": "Last Christmas",
+    "displayName": "",
+    "color": "#FFFFFF",
+    "preview": "oct_sid_211.png"
+  },
+  {
+    "id": "rank_1212",
+    "name": "Santa Tell Me",
+    "displayName": "",
+    "color": "#FFFFFF",
+    "preview": "oct_sid_212.png"
+  },
+  {
+    "id": "rank_1206",
+    "name": "Grandma Got Run over by a Reindeer",
+    "displayName": "",
+    "color": "#FFFFFF",
+    "preview": "oct_sid_206.png"
   }
 ]

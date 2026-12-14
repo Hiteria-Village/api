@@ -1,28 +1,21 @@
 {
   "items": [
     {
-      "title": "New Tracks | Out Now!",
-      "description": "Get up and jump, because these tracks will blow you away and are racing into the shop this week!\n\nDrop 1: Ain't In LA & Jump - Wednesday!\nDrop 2: Blow & Super Sonic Racing - Friday!",
-      "imageUrl": "https://raw.githubusercontent.com/Hiteria-Village/api/main/api/news/octave_week_44.png",
-      "tabActiveTime": 	1796652000 
-    },
-    {            
-      "title": "Flower Man | New Track!",
-      "description": "Flower Man by Toby Fox & Camellia is available in-game in both the shop and on rotation right now!",
-      "imageUrl": "https://raw.githubusercontent.com/Hiteria-Village/api/main/api/news/octave_shock_drop_fm.png",
-      "tabActiveTime": 	 1796320800     
-    },
-    {       
-      "title": "Octavemas Is Here!",
-      "description": "Press E to open the side-menu and click the Event button to open your Octavemas event tab! Check out some nice rewards provided by Santanox and his little elves!",
-      "imageUrl": "https://raw.githubusercontent.com/Hiteria-Village/api/main/api/news/octavemas.png",
-      "tabActiveTime": 	1796047200            
+      "title": "New Tracks | Coming Soon!",
+      "description": "Dear all Octavians. As a gift from us to you, we will be giving you our most festive drop to fit the time of year!\n\nDrop 1: Your Door Was Locked & Snow Halation - Wednesday!\nDrop 2: Last Christmas & Santa Tell Me - Friday!",
+      "imageUrl": "https://raw.githubusercontent.com/Hiteria-Village/api/main/api/news/octave_week_45.png",
+      "tabActiveTime": 	1797256800             
     },
     {
       "title": "Last Weeks Tracks | Out Now!",
       "description": "Check out last weeks releases!",
-      "imageUrl": "https://raw.githubusercontent.com/Hiteria-Village/api/main/api/news/octave_week_43.png",
+      "imageUrl": "https://raw.githubusercontent.com/Hiteria-Village/api/main/api/news/octave_week_44.png",
       "tabActiveTime": 	1796047200
+    },
+    {       
+      "title": "Octavemas Is Here!",
+      "description": "Press E to open the side-menu and click the Event button to open your Octavemas event tab! Check out some nice rewards provided by Santanox and his little elves!",
+      "imageUrl": "https://raw.githubusercontent.com/Hiteria-Village/api/main/api/news/octavemas.png"       
     }
   ]
 }            
