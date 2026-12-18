@@ -1,44 +1,53 @@
 [
   {
     "type": "BUNDLE",
-    "bundleId": "music_bundle_50",
+    "bundleId": "music_bundle_51",
     "layout": "TALL_RECTANGLE",
     "isNew": true       
   },
   {
-    "itemRef": "eid_15",
+    "itemRef": "sid_189",
     "cost": 500,
     "layout": "SMALL",
     "isNew": true
   },
-  {     
-    "itemRef": "eid_13",
-    "cost": 300,
-    "layout": "SMALL",
-    "isNew": true
-  },
-  {    
-    "itemRef": "sid_205",
+  {
+    "itemRef": "sid_197",
     "cost": 500,
     "layout": "SMALL",
     "isNew": true
   },
-  {    
-    "itemRef": "sid_207",
+  {
+    "itemRef": "sid_211",
     "cost": 500,
     "layout": "SMALL",
     "isNew": true
   },
-  {    
-    "itemRef": "sid_213",
+  {
+    "itemRef": "sid_212",
     "cost": 500,
     "layout": "SMALL",
     "isNew": true
   },
-  {    
-    "itemRef": "sid_215",
+  {
+    "itemRef": "sid_71",
     "cost": 500,
     "layout": "SMALL",
-    "isNew": true                                          
+    "isNew": true
+  },
+  {
+    "itemRef": "sid_167",
+    "cost": 500,
+    "layout": "SMALL"
+  },
+  {
+    "itemRef": "sid_158",
+    "cost": 500,
+    "layout": "SMALL"
+  },
+  {
+    "itemRef": "mid_02",
+    "cost": 1000,
+    "layout": "SMALL"                                                                   
   }
 ]

@@ -131,7 +131,7 @@
     "count": 1,
     "name": "Golden Guitar",
     "description": "A guitar made with pure Hiterian gold!",
-    "cost": 5000,
+    "cost": 3000,
     "type": "instrument",
     "layout": "NORMAL",
     "buyType": "GEMS"
@@ -141,7 +141,7 @@
     "count": 1,
     "name": "Golden Microphone",
     "description": "A microphone made with pure Hiterian gold!",
-    "cost": 5000,
+    "cost": 3000,
     "type": "instrument",
     "layout": "NORMAL",
     "buyType": "GEMS"   
@@ -151,7 +151,7 @@
     "count": 1,
     "name": "Golden Keytar",
     "description": "A keytar made with pure Hiterian gold!",
-    "cost": 5000,
+    "cost": 2000,
     "type": "instrument",
     "layout": "NORMAL",
     "buyType": "GEMS"
@@ -161,7 +161,7 @@
     "count": 1,
     "name": "Golden Bass",
     "description": "A bass made with pure Hiterian gold!",
-    "cost": 5000,
+    "cost": 2000,
     "type": "instrument",
     "layout": "NORMAL",
     "buyType": "GEMS"

@@ -498,6 +498,16 @@
       "ifOwned1": 40,
       "ifOwned2": 60,
       "visualOverride": null
+    }, 
+    "music_bundle_51": {
+      "name": "Week 45 | Music Pack",
+      "description": "Super Holly Super Jolly",
+      "basePrice": 2000,
+      "items": ["sid_189", "sid_197", "sid_211", "sid_212"],
+      "discount": 30,
+      "ifOwned1": 40,
+      "ifOwned2": 60,
+      "visualOverride": null
     }
   }
 }
