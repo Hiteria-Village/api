@@ -10174,7 +10174,7 @@
     "createdAt": "2026-12-18T00:00:00.000Z",
     "lastFeatured": "2026-12-18T00:00:00.000Z",
     "complete": "100%",
-    "spotify": "",
+    "spotify": "65BYTPcKXMrGKigdSAiH86",
     "videoUrl": "yourdoorwaslocked.mp4",
     "videoPosition": 50,
     "loading_phrase": "oct_sid_189.png",
@@ -10223,7 +10223,7 @@
     "createdAt": "2026-12-18T00:00:00.000Z",
     "lastFeatured": "2026-12-18T00:00:00.000Z",
     "complete": "100%",
-    "spotify": "",
+    "spotify": "4K65wBvHQPmnD6bTdN6BHt",
     "videoUrl": "snowhalation.mp4",
     "videoPosition": 50,
     "loading_phrase": "oct_sid_197.png",
@@ -10272,7 +10272,7 @@
     "createdAt": "2026-12-18T00:00:00.000Z",
     "lastFeatured": "2026-12-18T00:00:00.000Z",
     "complete": "100%",
-    "spotify": "",
+    "spotify": "2FRnf9qhLbvw8fu4IBXx78",
     "videoUrl": "lastchristmas.mp4",
     "videoPosition": 50,
     "loading_phrase": "oct_sid_211.png",
@@ -10321,7 +10321,7 @@
     "createdAt": "2026-12-18T00:00:00.000Z",
     "lastFeatured": "2026-12-18T00:00:00.000Z",
     "complete": "100%",
-    "spotify": "",
+    "spotify": "0lizgQ7Qw35od7CYaoMBZb",
     "videoUrl": "santatellme.mp4",
     "videoPosition": 50,
     "loading_phrase": "oct_sid_212.png",
@@ -10370,7 +10370,7 @@
     "createdAt": "2026-12-12T00:00:00.000Z",
     "lastFeatured": "2026-12-12T00:00:00.000Z",
     "complete": "100%",
-    "spotify": "",
+    "spotify": "49iHYFjT5yO6WEw6KerX9o",
     "videoUrl": "grandmagotrunoverbyareindeer.mp4",
     "videoPosition": 50,
     "loading_phrase": "oct_sid_206.png",
@@ -10378,6 +10378,55 @@
     "previewUrl": "/api/assets/audio/grandmagotrunoverbyareindeer.mp3",
     "shop": false,
     "sid": "sid_206",
+    "modalShadowColors": {
+      "default": {
+        "color1": "#8a2be2",
+        "color2": "#4b0082"
+      },
+      "hover": {
+        "color1": "#4b0082",
+        "color2": "#8a2be2"
+      }
+    },
+    "youtubeLinks": {
+      "vocals": "",
+      "lead": "",
+      "bass": "",
+      "drums": ""
+    },
+    "charter": "Equinox"
+  },
+  "christmasinhiteria": {
+    "title": "Christmas in Hiteria",
+    "artist": "UpGoofed",
+    "releaseYear": 2026,
+    "cover": "christmasinhiteria.png",
+    "bpm": 93,
+    "key": "C# Major",
+    "duration": "3m 36s",
+    "album": "Hiteria's Greatest Hits - Volume 1",
+    "genre": "Classical/Traditional",
+    "rating": "Everyone",
+    "difficulties": {
+      "vocals": 5,
+      "lead": 6,
+      "bass": 4,
+      "drums": 5,
+      "plastic-bass": -1,
+      "plastic-drums": -1,
+      "plastic-guitar": -1
+    },
+    "createdAt": "2026-12-20T00:00:00.000Z",
+    "lastFeatured": "2026-12-20T00:00:00.000Z",
+    "complete": "100%",
+    "spotify": "",
+    "videoUrl": "christmasinhiteria.mp4",
+    "videoPosition": 50,
+    "loading_phrase": "oct_sid_209.png",
+    "rank": true,
+    "previewUrl": "/api/assets/audio/christmasinhiteria.mp3",
+    "shop": false,
+    "sid": "sid_209",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
