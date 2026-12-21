@@ -89,6 +89,15 @@ document.addEventListener('DOMContentLoaded', () => {
   // Utility Functions
   const utils = {
     isMobile: () => window.innerWidth <= 768,
+    /**
+     while it is true some dogs fart. Others play the keyboard
+     */
+    usesKeysIcon: (track, instrument) => {
+      if (!track) return false;
+      const flag = { lead: 'keys', vocals: 'vocals-keys', bass: 'bass-keys' }[instrument];
+      const value = flag ? track[flag] : undefined;
+      return value === true || value === 'true';
+    },
     debounce: (fn, delay) => {
       let timeout;
       return (...args) => {
@@ -1023,8 +1032,8 @@ document.addEventListener('DOMContentLoaded', () => {
           const li = document.createElement('li');
           li.setAttribute('data-instrument', instrument);
           li.className = instrument === selectedInstrument ? 'active' : '';
-          const iconClass = (instrument === 'lead' && track.keys === 'true') ? 'keys' : instrument;
-          const displayName = (instrument === 'lead' && track.keys === 'true') ? 'Keys' : instrument.charAt(0).toUpperCase() + instrument.slice(1);
+          const iconClass = utils.usesKeysIcon(track, instrument) ? 'keys' : instrument;
+          const displayName = (instrument === 'lead' && utils.usesKeysIcon(track, 'lead')) ? 'Keys' : instrument.charAt(0).toUpperCase() + instrument.slice(1);
           li.innerHTML = `<span class="instrument-icon ${iconClass}"></span>${displayName}`;
           li.addEventListener('click', () => {
             elements.instrumentList.querySelectorAll('li').forEach((item) => item.classList.remove('active'));
@@ -1433,14 +1442,15 @@ document.addEventListener('DOMContentLoaded', () => {
         if (level !== undefined && level !== null && level !== -1) {
           const difficultyElement = document.createElement('div');
           difficultyElement.classList.add('difficulty');
-          let barsHTML = '';
+          const shown = Math.max(0, Math.min(level + 1, maxBars));
+          let dotsHTML = '';
           for (let i = 1; i <= maxBars; i++) {
-            barsHTML += `<div class="difficulty-bar"><span class="${i <= level + 1 ? 'active' : ''}"></span></div>`;
+            dotsHTML += `<span class="difficulty-dot ${i <= shown ? 'filled' : 'empty'}"></span>`;
           }
-          const iconClass = (instrument === 'lead' && track && track.keys === 'true') ? 'keys' : instrument;
+          const iconClass = utils.usesKeysIcon(track, instrument) ? 'keys' : instrument;
           difficultyElement.innerHTML = `
             <div class="instrument-icon ${iconClass}"></div>
-            <div class="difficulty-bars">${barsHTML}</div>
+            <div class="difficulty-dots${shown === maxBars ? ' max' : ''}" title="${shown}/${maxBars}">${dotsHTML}</div>
           `;
           container.appendChild(difficultyElement);
         }

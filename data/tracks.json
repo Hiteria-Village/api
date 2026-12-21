@@ -7390,7 +7390,7 @@
         "color2": "#8a2be2"
       }
     },
-    "youtubeLinks": {
+    "youtubeLinks": { 
       "vocals": "",
       "lead": "",
       "bass": "",
@@ -8467,6 +8467,7 @@
     "previewUrl": "/api/assets/audio/adarkzone.mp3",
     "shop": false,
     "sid": "sid_185",
+    "keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -8496,6 +8497,7 @@
     "album": "Smile 2: The Skye Riley EP",
     "genre": "Dance/Electronic",
     "rating": "Everyone",
+    "keys": "true",
     "difficulties": {
       "vocals": 3,
       "lead": 2,
@@ -8565,6 +8567,7 @@
     "previewUrl": "/api/assets/audio/sweetwitchgirl.mp3",
     "shop": false,
     "sid": "sid_177",
+    "keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -8614,6 +8617,7 @@
     "previewUrl": "/api/assets/audio/aghostspumpkinsoupforpumpkinhill.mp3",
     "shop": false,
     "sid": "sid_181",
+    "keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -8692,6 +8696,7 @@
     "album": "New Eyes",
     "genre": "Pop",
     "rating": "Everyone",
+    "keys": "true",
     "difficulties": {
       "vocals": 2,
       "lead": 3,
@@ -8839,6 +8844,7 @@
     "album": "Me 4 U",
     "genre": "Dance/Electronic",
     "rating": "Everyone",
+    "keys": "true",
     "difficulties": {
       "vocals": 3,
       "lead": 2,
@@ -8957,6 +8963,7 @@
     "previewUrl": "/api/assets/audio/bubblegumtrash.mp3",
     "shop": false,
     "sid": "sid_178",
+    "keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -9182,6 +9189,7 @@
     "album": "HIT THE JACKPOT! (Hakari Dance) (Single)",
     "genre": "Dance/Electronic",
     "rating": "Everyone",
+    "keys": "true",
     "difficulties": {
       "vocals": 4,
       "lead": 3,
@@ -9349,6 +9357,7 @@
     "previewUrl": "/api/assets/audio/prettyfouru.mp3",
     "shop": false,
     "sid": "sid_225",
+    "keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -9427,6 +9436,7 @@
     "album": "PaRappa The Rapper (Original Game Soundtrack)",
     "genre": "Rap/Hip-Hop",
     "rating": "Everyone",
+    "keys": "true",
     "difficulties": {
       "vocals": 3,
       "lead": 3,
@@ -9476,6 +9486,7 @@
     "album": "Bloons Tower Defense 5 (Official Soundtrack)",
     "genre": "Rock/Metal",
     "rating": "Everyone",
+    "keys": "true",
     "difficulties": {
       "vocals": 3,
       "lead": 3,
@@ -9525,6 +9536,7 @@
     "album": "Industrial Sunset Memories",
     "genre": "Dance/Electronic",
     "rating": "Everyone",
+    "keys": "true",
     "difficulties": {
       "vocals": 4,
       "lead": 2,
@@ -9574,6 +9586,7 @@
     "album": "Power Attack (Single)",
     "genre": "Dance/Electronic",
     "rating": "Everyone",
+    "keys": "true",
     "difficulties": {
       "vocals": 3,
       "lead": 6,
@@ -9643,6 +9656,7 @@
     "previewUrl": "/api/assets/audio/feelagain.mp3",
     "shop": false,
     "sid": "sid_183",
+    "keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -9691,6 +9705,7 @@
     "rank": true,
     "previewUrl": "/api/assets/audio/gooddaysbaddays.mp3",
     "shop": false,
+    "keys": "true",
     "sid": "sid_193",
     "modalShadowColors": {
       "default": {
@@ -9839,6 +9854,8 @@
     "previewUrl": "/api/assets/audio/wethands.mp3",
     "shop": false,
     "sid": "sid_202",
+    "keys": "true",
+    "bass-keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -9888,6 +9905,7 @@
     "previewUrl": "/api/assets/audio/flowerman.mp3",
     "shop": false,
     "sid": "sid_204",
+    "vocals-keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -9937,6 +9955,7 @@
     "previewUrl": "/api/assets/audio/supersonicracing.mp3",
     "shop": false,
     "sid": "sid_205",
+    "keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -9986,6 +10005,7 @@
     "previewUrl": "/api/assets/audio/aintinla.mp3",
     "shop": false,
     "sid": "sid_207",
+    "keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -10035,6 +10055,7 @@
     "previewUrl": "/api/assets/audio/jump.mp3",
     "shop": false,
     "sid": "sid_213",
+    "keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -10084,6 +10105,7 @@
     "previewUrl": "/api/assets/audio/blow.mp3",
     "shop": false,
     "sid": "sid_215",
+    "keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -10133,6 +10155,8 @@
     "previewUrl": "/api/assets/audio/snowdintown.mp3",
     "shop": false,
     "sid": "sid_214",
+    "keys": "true",
+    "vocals-keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -10182,6 +10206,7 @@
     "previewUrl": "/api/assets/audio/yourdoorwaslocked.mp3",
     "shop": false,
     "sid": "sid_189",
+    "keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -10231,6 +10256,7 @@
     "previewUrl": "/api/assets/audio/snowhalation.mp3",
     "shop": false,
     "sid": "sid_197",
+    "keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -10280,6 +10306,7 @@
     "previewUrl": "/api/assets/audio/lastchristmas.mp3",
     "shop": false,
     "sid": "sid_211",
+    "keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -10329,6 +10356,7 @@
     "previewUrl": "/api/assets/audio/santatellme.mp3",
     "shop": false,
     "sid": "sid_212",
+    "keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -10378,6 +10406,7 @@
     "previewUrl": "/api/assets/audio/grandmagotrunoverbyareindeer.mp3",
     "shop": false,
     "sid": "sid_206",
+    "keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",
@@ -10419,7 +10448,7 @@
     "createdAt": "2026-12-20T00:00:00.000Z",
     "lastFeatured": "2026-12-20T00:00:00.000Z",
     "complete": "100%",
-    "spotify": "",
+    "spotify": "1alXCMTurWrBu81SkzMIag",
     "videoUrl": "christmasinhiteria.mp4",
     "videoPosition": 50,
     "loading_phrase": "oct_sid_209.png",
@@ -10427,6 +10456,8 @@
     "previewUrl": "/api/assets/audio/christmasinhiteria.mp3",
     "shop": false,
     "sid": "sid_209",
+    "keys": "true",
+    "vocals-keys": "true",
     "modalShadowColors": {
       "default": {
         "color1": "#8a2be2",

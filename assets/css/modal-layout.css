@@ -575,13 +575,8 @@
         margin-right: 6px;
     }
 
-    .difficulty-bar {
-        height: 16px;
-    }
-
-    .difficulty-bar span {
-        width: 5px;
-        margin-right: 3px;
+    .difficulty-dots {
+        --dot-px: 2px;
     }
 
     /* black screen on mobile when no preview video */
