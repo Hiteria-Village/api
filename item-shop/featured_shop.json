@@ -76,17 +76,17 @@
   },
   {
     "itemRef": "eid_13",
-    "cost": 500,
+    "cost": 300,
     "layout": "SMALL"
   },
   {
     "itemRef": "eid_03",
-    "cost": 500,
+    "cost": 200,
     "layout": "SMALL"
   },
   {
     "itemRef": "eid_09",
-    "cost": 500,
+    "cost": 300,
     "layout": "SMALL"                                                                               
   }
 ]
