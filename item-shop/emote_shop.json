@@ -2,14 +2,12 @@
   {
   "itemRef": "eid_15",
   "layout": "SMALL",
-  "cost": 500,
-  "isNew": true
+  "cost": 500
   },
   {
   "itemRef": "eid_13",
   "layout": "SMALL",
-  "cost": 300,
-  "isNew": true
+  "cost": 300
   },
   {        
   "itemRef": "eid_09",

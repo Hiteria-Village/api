@@ -30,23 +30,63 @@
     "isNew": true
   },
   {
-    "itemRef": "sid_71",
+    "itemRef": "sid_105",
     "cost": 500,
     "layout": "SMALL"
   },
   {
-    "itemRef": "sid_167",
+    "itemRef": "sid_106",
     "cost": 500,
     "layout": "SMALL"
   },
   {
-    "itemRef": "sid_158",
+    "itemRef": "sid_52",
     "cost": 500,
     "layout": "SMALL"
   },
   {
-    "itemRef": "mid_02",
-    "cost": 1000,
-    "layout": "SMALL"                                                                   
+    "itemRef": "sid_01",
+    "cost": 500,
+    "layout": "SMALL"
+  },
+  {
+    "itemRef": "sid_147",
+    "cost": 500,
+    "layout": "SMALL"
+  },
+  {
+    "itemRef": "sid_50",
+    "cost": 500,
+    "layout": "SMALL"
+  },
+  {
+    "itemRef": "sid_63",
+    "cost": 500,
+    "layout": "SMALL"
+  },
+  {
+    "itemRef": "sid_58",
+    "cost": 500,
+    "layout": "SMALL"
+  },
+  {
+    "itemRef": "sid_07",
+    "cost": 500,
+    "layout": "SMALL"
+  },
+  {
+    "itemRef": "eid_13",
+    "cost": 500,
+    "layout": "SMALL"
+  },
+  {
+    "itemRef": "eid_03",
+    "cost": 500,
+    "layout": "SMALL"
+  },
+  {
+    "itemRef": "eid_09",
+    "cost": 500,
+    "layout": "SMALL"                                                                               
   }
 ]
