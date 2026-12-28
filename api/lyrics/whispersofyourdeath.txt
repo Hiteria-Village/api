@@ -1,0 +1,64 @@
+[00:06.10]{agent:v1}Begging from the floor
+<Begging:6.1:6.9625|from:6.9625:8.6875|the:7.825:10.4125|floor:8.6875:9.55>
+[00:09.55]{agent:v1}As you stare in the face of starvation
+<As:9.55:10.18|you:10.18:11.44|stare:10.81:12.7|in:11.44:13.96|the:12.07:15.22|face:12.7:16.48|of:13.33:17.74|starvation:13.96:14.59>
+[00:14.59]{agent:v1}Sacrifice myself to secure your safety
+<Sacrifice:14.59:15.845|myself:15.845:18.355|to:17.1:20.865|secure:18.355:23.375|your:19.61:25.885|safety:20.865:22.12>
+[00:22.12]{agent:v1}
+[00:24.47]{agent:v1}I choked on the taste of tears
+<I:24.47:25.031429|choked:25.031429:26.154286|on:25.592857:27.277143|the:26.154286:28.4|taste:26.715714:29.522857|of:27.277143:30.645714|tears:27.838571:28.4>
+[00:28.40]{agent:v1}Til both of my eyes ran dry
+<Til:28.4:29.114286|both:29.114286:30.542857|of:29.828571:31.971429|my:30.542857:33.4|eyes:31.257143:34.828571|ran:31.971429:36.257143|dry:32.685714:33.4>
+[00:33.40]{agent:v1}Refusing to believe false prophets
+<Refusing:33.4:34.646|to:34.646:37.138|believe:35.892:39.63|false:37.138:42.122|prophets:38.384:39.63>
+[00:39.63]{agent:v1}That claimed you would not survive
+<That:39.63:40.456667|claimed:40.456667:42.11|you:41.283333:43.763333|would:42.11:45.416667|not:42.936667:47.07|survive:43.763333:44.59>
+[00:44.59]{agent:v1}It's hard to breathe without you sleeping on my chest
+<It's:44.59:45.359|hard:45.359:46.897|to:46.128:48.435|breathe:46.897:49.973|without:47.666:51.511|you:48.435:53.049|sleeping:49.204:54.587|on:49.973:56.125|my:50.742:57.663|chest:51.511:52.28>
+[00:52.28]{agent:v1}Sick and withering from the whispers of your death
+<Sick:52.28:53.162222|and:53.162222:54.926667|withering:54.044444:56.691111|from:54.926667:58.455556|the:55.808889:60.22|whispers:56.691111:61.984444|of:57.573333:63.748889|your:58.455556:65.513333|death:59.337778:60.22>
+[01:00.22]{agent:v1}Forever your saviour, as much as you are mine
+<Forever:60.22:61.046667|your:61.046667:62.7|saviour,:61.873333:64.353333|as:62.7:66.006667|much:63.526667:67.66|as:64.353333:69.313333|you:65.18:70.966667|are:66.006667:72.62|mine:66.833333:67.66>
+[01:07.66]{agent:v1}And for that I promise to protect you
+<And:67.66:68.36375|for:68.36375:69.77125|that:69.0675:71.17875|I:69.77125:72.58625|promise:70.475:73.99375|to:71.17875:75.40125|protect:71.8825:76.80875|you:72.58625:73.29>
+[01:13.29]{agent:v1}Until the day I die
+<Until:73.29:74.144|the:74.144:75.852|day:74.998:77.56|I:75.852:79.268|die:76.706:77.56>
+[01:17.56]{agent:v1}
+[01:19.90]{agent:v1}Clinging to what little you had come with
+<Clinging:79.9:80.41125|to:80.41125:81.43375|what:80.9225:82.45625|little:81.43375:83.47875|you:81.945:84.50125|had:82.45625:85.52375|come:82.9675:86.54625|with:83.47875:83.99>
+[01:23.99]{agent:v1}Until my fingernails scratchеd through to bone
+<Until:83.99:84.7|my:84.7:86.12|fingernails:85.41:87.54|scratchеd:86.12:88.96|through:86.83:90.38|to:87.54:91.8|bone:88.25:88.96>
+[01:28.96]{agent:v1}Collapsing in arms of uncertainty
+<Collapsing:88.96:89.95|in:89.95:91.93|arms:90.94:93.91|of:91.93:95.89|uncertainty:92.92:93.91>
+[01:33.91]{agent:v1}Knowing I could nevеr let you go
+<Knowing:93.91:94.651429|I:94.651429:96.134286|could:95.392857:97.617143|nevеr:96.134286:99.1|let:96.875714:100.582857|you:97.617143:102.065714|go:98.358571:99.1>
+[01:39.10]{agent:v1}Tearing out what's left of my insides
+<Tearing:99.1:99.68|out:99.68:100.84|what's:100.26:102.0|left:100.84:103.16|of:101.42:104.32|my:102.0:105.48|insides:102.58:103.16>
+[01:43.16]{agent:v1}To spare you from your sickness
+<To:103.16:103.843333|spare:103.843333:105.21|you:104.526667:106.576667|from:105.21:107.943333|your:105.893333:109.31|sickness:106.576667:107.26>
+[01:47.26]{agent:v1}I promise to protect you
+<I:107.26:108.112|promise:108.112:109.816|to:108.964:111.52|protect:109.816:113.224|you:110.668:111.52>
+[01:51.52]{agent:v1}Until the day I die
+<Until:111.52:112.342|the:112.342:113.986|day:113.164:115.63|I:113.986:117.274|die:114.808:115.63>
+[01:55.63]{agent:v1}Make your cancer mine
+<Make:115.63:116.7475|your:116.7475:118.9825|cancer:117.865:121.2175|mine:118.9825:120.1>
+[02:00.10]{agent:v1}
+[02:04.09]{agent:v1}Make your cancer mine
+<Make:124.09:125.1675|your:125.1675:127.3225|cancer:126.245:129.4775|mine:127.3225:128.4>
+[02:08.40]{agent:v1}
+[02:12.00]{agent:v1}It's hard to breathe without you sleeping on my chest
+<It's:132.0:132.758|hard:132.758:134.274|to:133.516:135.79|breathe:134.274:137.306|without:135.032:138.822|you:135.79:140.338|sleeping:136.548:141.854|on:137.306:143.37|my:138.064:144.886|chest:138.822:139.58>
+[02:19.58]{agent:v1}Sick and withering from the whispers of your death
+<Sick:139.58:140.372222|and:140.372222:141.956667|withering:141.164444:143.541111|from:141.956667:145.125556|the:142.748889:146.71|whispers:143.541111:148.294444|of:144.333333:149.878889|your:145.125556:151.463333|death:145.917778:146.71>
+[02:26.71]{agent:v1}Forever your saviour, as much as you are mine
+<Forever:146.71:147.586667|your:147.586667:149.34|saviour,:148.463333:151.093333|as:149.34:152.846667|much:150.216667:154.6|as:151.093333:156.353333|you:151.97:158.106667|are:152.846667:159.86|mine:153.723333:154.6>
+[02:34.60]{agent:v1}And for that I promise to protect you
+<And:154.6:155.3375|for:155.3375:156.8125|that:156.075:158.2875|I:156.8125:159.7625|promise:157.55:161.2375|to:158.2875:162.7125|protect:159.025:164.1875|you:159.7625:160.5>
+[02:40.50]{agent:v1}Until the day I die
+<Until:160.5:161.57|the:161.57:163.71|day:162.64:165.85|I:163.71:167.99|die:164.78:165.85>
+[02:45.85]{agent:v1}Make your cancer mine
+<Make:165.85:166.9775|your:166.9775:169.2325|cancer:168.105:171.4875|mine:169.2325:170.36>
+[02:50.36]{agent:v1}
+[02:54.13]{agent:v1}Make your cancer mine
+<Make:174.13:174.695|your:174.695:175.825|cancer:175.26:176.955|mine:175.825:176.39>
+[02:57.25]{agent:v1}

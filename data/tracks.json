@@ -10475,5 +10475,202 @@
       "drums": ""
     },
     "charter": "Equinox"
+  },
+  "tearsdontfall": {
+    "title": "Tears Don't Fall",
+    "artist": "Bullet For My Valentine",
+    "releaseYear": 2006,
+    "cover": "tearsdontfall.png",
+    "bpm": 81,
+    "key": "G Minor",
+    "duration": "5m 54s",
+    "album": "The Poison",
+    "genre": "Rock/Metal",
+    "rating": "Everyone",
+    "difficulties": {
+      "vocals": 3,
+      "lead": 5,
+      "bass": 4,
+      "drums": 5,
+      "plastic-bass": -1,
+      "plastic-drums": -1,
+      "plastic-guitar": -1
+    },
+    "createdAt": "2027-01-01T00:00:00.000Z",
+    "lastFeatured": "2027-01-01T00:00:00.000Z",
+    "complete": "100%",
+    "spotify": "5pKCDm2fw4k6D6C5Rk646C",
+    "videoUrl": "tearsdontfall.mp4",
+    "videoPosition": 50,
+    "loading_phrase": "oct_sid_208.png",
+    "rank": true,
+    "previewUrl": "/api/assets/audio/tearsdontfall.mp3",
+    "shop": false,
+    "sid": "sid_208",
+    "modalShadowColors": {
+      "default": {
+        "color1": "#8a2be2",
+        "color2": "#4b0082"
+      },
+      "hover": {
+        "color1": "#4b0082",
+        "color2": "#8a2be2"
+      }
+    },
+    "youtubeLinks": {
+      "vocals": "",
+      "lead": "",
+      "bass": "",
+      "drums": ""
+    },
+    "charter": "Equinox"
+  },
+  "intoodeep": {
+    "title": "In Too Deep",
+    "artist": "Sum 41",
+    "releaseYear": 2001,
+    "cover": "intoodeep.png",
+    "bpm": 116,
+    "key": "E Major",
+    "duration": "3m 31s",
+    "album": "All Killer No Filler",
+    "genre": "Rock/Metal",
+    "rating": "Everyone",
+    "difficulties": {
+      "vocals": 2,
+      "lead": 4,
+      "bass": 3,
+      "drums": 4,
+      "plastic-bass": -1,
+      "plastic-drums": -1,
+      "plastic-guitar": -1
+    },
+    "createdAt": "2027-01-01T00:00:00.000Z",
+    "lastFeatured": "2027-01-01T00:00:00.000Z",
+    "complete": "100%",
+    "spotify": "1HNE2PX70ztbEl6MLxrpNL",
+    "videoUrl": "intoodeep.mp4",
+    "videoPosition": 50,
+    "loading_phrase": "oct_sid_220.png",
+    "rank": true,
+    "previewUrl": "/api/assets/audio/intoodeep.mp3",
+    "shop": false,
+    "sid": "sid_220",
+    "keys": "true",
+    "modalShadowColors": {
+      "default": {
+        "color1": "#8a2be2",
+        "color2": "#4b0082"
+      },
+      "hover": {
+        "color1": "#4b0082",
+        "color2": "#8a2be2"
+      }
+    },
+    "youtubeLinks": {
+      "vocals": "",
+      "lead": "",
+      "bass": "",
+      "drums": ""
+    },
+    "charter": "Luna"
+  },
+  "reflection": {
+    "title": "Reflection",
+    "artist": "Counterparts",
+    "releaseYear": 2011,
+    "cover": "reflection.png",
+    "bpm": 155,
+    "key": "A Major",
+    "duration": "3m 18s",
+    "album": "The Current Will Carry Us",
+    "genre": "Punk/Ska/Hardcore",
+    "rating": "Everyone",
+    "difficulties": {
+      "vocals": 2,
+      "lead": 4,
+      "bass": 2,
+      "drums": 5,
+      "plastic-bass": -1,
+      "plastic-drums": -1,
+      "plastic-guitar": -1
+    },
+    "createdAt": "2026-12-30T00:00:00.000Z",
+    "lastFeatured": "2026-12-30T00:00:00.000Z",
+    "complete": "100%",
+    "spotify": "2lw3m1r7vDESLtxodTathU",
+    "videoUrl": "reflection.mp4",
+    "videoPosition": 50,
+    "loading_phrase": "oct_sid_227.png",
+    "rank": true,
+    "previewUrl": "/api/assets/audio/reflection.mp3",
+    "shop": false,
+    "sid": "sid_227",
+    "modalShadowColors": {
+      "default": {
+        "color1": "#8a2be2",
+        "color2": "#4b0082"
+      },
+      "hover": {
+        "color1": "#4b0082",
+        "color2": "#8a2be2"
+      }
+    },
+    "youtubeLinks": {
+      "vocals": "",
+      "lead": "",
+      "bass": "",
+      "drums": ""
+    },
+    "charter": "Equinox"
+  },
+  "whispersofyourdeath": {
+    "title": "Whispers of Your Death",
+    "artist": "Counterparts",
+    "releaseYear": 2022,
+    "cover": "whispersofyourdeath.png",
+    "bpm": 118,
+    "key": "F Major",
+    "duration": "3m 00s",
+    "album": "A Eulogy for Those Still Here",
+    "genre": "Rock/Metal",
+    "rating": "Everyone",
+    "difficulties": {
+      "vocals": 3,
+      "lead": 4,
+      "bass": 4,
+      "drums": 5,
+      "plastic-bass": -1,
+      "plastic-drums": -1,
+      "plastic-guitar": -1
+    },
+    "createdAt": "2026-12-30T00:00:00.000Z",
+    "lastFeatured": "2026-12-30T00:00:00.000Z",
+    "complete": "100%",
+    "spotify": "0nTf5mTV81YJydzYYglpcc",
+    "videoUrl": "whispersofyourdeath.mp4",
+    "videoPosition": 50,
+    "loading_phrase": "oct_sid_230.png",
+    "rank": true,
+    "previewUrl": "/api/assets/audio/whispersofyourdeath.mp3",
+    "shop": false,
+    "sid": "sid_230",
+    "modalShadowColors": {
+      "default": {
+        "color1": "#8a2be2",
+        "color2": "#4b0082"
+      },
+      "hover": {
+        "color1": "#4b0082",
+        "color2": "#8a2be2"
+      }
+    },
+    "youtubeLinks": {
+      "vocals": "",
+      "lead": "",
+      "bass": "",
+      "drums": ""
+    },
+    "charter": "Equinox"
   }
 }

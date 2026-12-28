@@ -1,0 +1,95 @@
+[00:29.01]{agent:v1}Let's go!
+<Let's:29.008:29.714|go!:29.714:35.937>
+[00:35.94]{agent:v1}
+[00:56.54]{agent:v1}With bloodshot eyes, I watch you sleeping
+<With:56.535:56.826|bloodshot:56.826:57.556|eyes,:57.556:58.923|I:58.923:59.271|watch:59.271:60.037|you:60.037:60.662|sleeping:60.662:62.262>
+[01:02.44]{agent:v1}The warmth I feel beside me is slowly fading
+<The:62.436:62.708|warmth:62.708:63.106|I:63.106:63.39|feel:63.39:63.85|beside:63.85:64.628|me:64.628:65.265|is:65.545:65.724|slowly:65.724:66.485|fading:66.485:67.214>
+[01:07.21]{agent:v1}Would she hear me if I called her name?
+<Would:67.214:67.608|she:67.608:68.176|hear:68.176:68.844|me:68.844:69.982|if:70.337:70.706|I:70.706:71.023|called:71.023:71.86|her:71.86:72.511|name?:72.511:73.299>
+[01:13.30]{agent:v1}Would she hold me if she knew my shame?
+<Would:73.299:73.681|she:73.681:74.127|hold:74.127:74.803|me:74.803:76.418|if:76.418:76.662|she:76.662:77.001|knew:77.001:77.758|my:77.758:78.334|shame?:78.334:80.053>
+[01:20.05]{agent:v1}There's always something different going wrong
+<There's:80.053:80.364|always:80.364:80.699|something:80.699:81.081|different:81.081:81.487|going:81.487:81.887|wrong:81.887:83.025>
+[01:23.05]{agent:v1}The path I walk's in the wrong direction
+<The:83.053:83.322|path:83.322:83.487|I:83.487:83.692|walk's:83.692:84.127|in:84.127:84.276|the:84.276:84.428|wrong:84.428:84.77|direction:84.77:86.028>
+[01:26.03]{agent:v1}There's always someone fucking hanging on
+<There's:86.028:86.267|always:86.267:86.596|someone:86.596:86.987|fucking:86.987:87.352|hanging:87.352:87.733|on:87.733:88.953>
+[01:29.02]{agent:v1}Can anybody help me make things better?
+<Can:89.017:89.303|anybody:89.303:89.953|help:89.953:90.179|me:90.179:90.375|make:90.375:90.76|things:90.76:91.23|better?:91.23:95.012>
+[01:32.74]{agent:v1}Your tears don't fall, they crash around me
+<Your:92.74:93.314|tears:93.314:94.03|don't:94.03:94.758|fall,:94.758:95.895|they:95.895:96.188|crash:96.188:96.722|around:96.722:97.205|me:97.205:98.674>
+[01:38.82]{agent:v1}Her conscience calls the guilty to come home
+<Her:98.819:99.265|conscience:99.265:100.833|calls:100.833:101.715|the:101.987:102.172|guilty:102.172:102.665|to:102.665:103.106|come:103.106:103.458|home:103.458:104.592>
+[01:44.70]{agent:v1}Your tears don't fall, they crash around me
+<Your:104.696:105.07|tears:105.07:105.885|don't:105.885:106.589|fall,:106.589:107.852|they:107.852:108.186|crash:108.186:108.599|around:108.599:109.131|me:109.131:110.512>
+[01:50.61]{agent:v1}Her conscience calls the guilty to come home
+<Her:110.613:111.045|conscience:111.045:112.562|calls:112.562:113.722|the:113.722:113.873|guilty:113.873:114.597|to:114.597:115.031|come:115.031:115.342|home:115.342:116.337>
+[01:56.34]{agent:v1}
+[01:58.77]{agent:v1}The moments died, I hear no screaming
+<The:118.77:118.997|moments:118.997:119.805|died,:119.805:120.774|I:121.11:121.518|hear:121.518:122.191|no:122.191:122.805|screaming:122.805:124.531>
+[02:04.70]{agent:v1}The visions left inside me are slowly fading
+<The:124.705:124.995|visions:124.995:125.736|left:125.736:126.194|inside:126.194:126.807|me:126.807:127.381|are:127.719:127.819|slowly:127.819:128.616|fading:128.616:129.436>
+[02:09.44]{agent:v1}Would she hear me if I called her name?
+<Would:129.436:129.764|she:129.764:130.405|hear:130.405:131.132|me:131.132:132.212|if:132.599:133.023|I:133.023:133.347|called:133.347:134.162|her:134.162:134.765|name?:134.765:135.48>
+[02:15.48]{agent:v1}Would she hold me if she knew my shame?
+<Would:135.48:135.811|she:135.811:136.303|hold:136.303:137.024|me:137.024:138.157|if:138.457:138.785|she:138.785:139.165|knew:139.165:140.037|my:140.037:140.694|shame?:140.694:142.302>
+[02:22.32]{agent:v1}There's always something different going wrong
+<There's:142.317:142.496|always:142.496:142.911|something:142.911:143.252|different:143.252:143.673|going:143.673:144.019|wrong:144.019:145.163>
+[02:25.24]{agent:v1}The path I walk's in the wrong direction
+<The:145.24:145.528|path:145.528:145.742|I:145.742:145.926|walk's:145.926:146.377|in:146.377:146.474|the:146.474:146.574|wrong:146.574:147.027|direction:147.027:148.227>
+[02:28.23]{agent:v1}There's always someone fucking hanging on
+<There's:148.227:148.539|always:148.539:148.88|someone:148.88:149.206|fucking:149.206:149.63|hanging:149.63:149.907|on:149.907:151.196>
+[02:31.20]{agent:v1}Can anybody help me make things better?
+<Can:151.201:151.528|anybody:151.528:152.234|help:152.234:152.402|me:152.402:152.64|make:152.64:153.023|things:153.023:153.358|better?:153.358:157.335>
+[02:34.84]{agent:v1}Your tears don't fall, they crash around me
+<Your:154.845:155.485|tears:155.485:156.272|don't:156.272:157.061|fall,:157.061:158.098|they:158.098:158.506|crash:158.506:158.846|around:158.846:159.376|me:159.376:160.932>
+[02:41.02]{agent:v1}Her conscience calls the guilty to come home
+<Her:161.016:161.434|conscience:161.434:162.853|calls:162.853:163.856|the:164.151:164.295|guilty:164.295:165.031|to:165.031:165.432|come:165.432:165.846|home:165.846:166.765>
+[02:46.92]{agent:v1}Your tears don't fall, they crash around me
+<Your:166.921:167.234|tears:167.234:168.085|don't:168.085:168.797|fall,:168.797:169.983|they:169.983:170.356|crash:170.356:170.768|around:170.768:171.298|me:171.298:172.739>
+[02:52.81]{agent:v1}Her conscience calls the guilty to come home
+<Her:172.807:173.377|conscience:173.377:174.726|calls:174.726:175.886|the:175.886:176.043|guilty:176.043:176.868|to:176.868:177.201|come:177.201:177.53|home:177.53:178.518>
+[02:58.52]{agent:v1}
+[03:28.78]{agent:v1}This battered room, I've seen before
+<This:208.782:209.115|battered:209.115:209.609|room,:209.609:209.942|I've:209.942:210.156|seen:210.156:210.578|before:210.578:212.133>
+[03:33.58]{agent:v1}The broken bones, they heal no more, no more
+<The:213.584:214.119|broken:214.119:214.693|bones,:214.693:214.892|they:214.892:215.247|heal:215.247:215.551|no:215.551:215.854|more,:215.854:216.573|no:216.833:217.181|more:217.181:218.583>
+[03:38.78]{agent:v1}With my last breath, I'm choking
+<With:218.781:219.076|my:219.076:219.368|last:219.368:219.741|breath,:219.741:220.092|I'm:220.092:220.314|choking:220.314:221.282>
+[03:41.33]{agent:v1}Will this ever end? I'm hoping
+<Will:221.333:221.616|this:221.616:221.825|ever:221.825:222.277|end?:222.277:222.599|I'm:222.599:222.841|hoping:222.841:223.767>
+[03:43.85]{agent:v1}My world is over one more time!
+<My:223.853:224.182|world:224.182:224.561|is:224.561:224.895|over:224.895:225.543|one:225.543:225.795|more:225.795:226.166|time!:226.166:227.453>
+[03:47.45]{agent:v1}
+[03:50.59]{agent:v1}Let's go!
+<Let's:230.585:230.919|go!:230.919:231.735>
+[03:51.73]{agent:v1}
+[04:14.69]{agent:v1}Would she hear me if I called her name?
+<Would:254.687:255.136|she:255.136:255.502|hear:255.502:256.254|me:256.254:257.272|if:257.697:258.103|I:258.103:258.414|called:258.414:259.235|her:259.235:259.929|name?:259.929:260.633>
+[04:20.63]{agent:v1}Would she hold me if she knew my shame?
+<Would:260.633:261.015|she:261.015:261.441|hold:261.441:262.163|me:262.163:263.299|if:263.636:263.981|she:263.981:264.353|knew:264.353:265.11|my:265.11:265.752|shame?:265.752:267.412>
+[04:27.41]{agent:v1}There's always something different going wrong
+<There's:267.412:267.746|always:267.746:268.007|something:268.007:268.391|different:268.391:268.756|going:268.756:269.164|wrong:269.164:270.317>
+[04:30.34]{agent:v1}The path I walk's in the wrong direction
+<The:270.341:270.711|path:270.711:270.926|I:270.926:271.078|walk's:271.078:271.455|in:271.455:271.658|the:271.658:271.798|wrong:271.798:272.149|direction:272.149:273.451>
+[04:33.45]{agent:v1}There's always someone fucking hanging on
+<There's:273.451:273.659|always:273.659:273.988|someone:273.988:274.339|fucking:274.339:274.744|hanging:274.744:275.136|on:275.136:276.373>
+[04:36.37]{agent:v1}Can anybody help me make things better?
+<Can:276.373:276.687|anybody:276.687:277.355|help:277.355:277.621|me:277.621:277.766|make:277.766:278.157|things:278.157:278.421|better?:278.421:282.485>
+[04:39.98]{agent:v1}Your tears don't fall, they crash around me
+<Your:279.979:280.556|tears:280.556:281.366|don't:281.366:282.092|fall,:282.092:283.292|they:283.292:283.585|crash:283.585:284.073|around:284.073:284.603|me:284.603:286.067>
+[04:46.12]{agent:v1}Her conscience calls the guilty to come home
+<Her:286.122:286.596|conscience:286.596:288.079|calls:288.079:289.229|the:289.229:289.429|guilty:289.429:290.025|to:290.025:290.422|come:290.422:290.808|home:290.808:292.02>
+[04:52.03]{agent:v1}Your tears don't fall, they crash around me
+<Your:292.03:292.466|tears:292.466:293.26|don't:293.26:294.009|fall,:294.009:295.082|they:295.082:295.421|crash:295.421:295.832|around:295.832:296.333|me:296.333:297.903>
+[04:58.00]{agent:v1}Her conscience calls the guilty to come
+<Her:298.001:298.346|conscience:298.346:299.903|calls:299.903:300.793|the:301.124:301.275|guilty:301.275:301.981|to:301.981:302.417|come:302.417:303.122>
+[05:03.12]{agent:v1}
+[05:04.99]{agent:v1}Better
+<Better:304.988:309.161>
+[05:06.75]{agent:v1}Your tears don't fall, they crash around me
+<Your:306.747:307.283|tears:307.283:308.071|don't:308.071:308.831|fall,:308.831:309.986|they:309.986:310.319|crash:310.319:310.847|around:310.847:311.336|me:311.336:312.707>
+[05:12.76]{agent:v1}Her conscience calls the guilty to come home
+<Her:312.762:313.299|conscience:313.299:314.764|calls:314.764:315.595|the:315.842:316.082|guilty:316.082:316.71|to:316.71:317.133|come:317.133:317.476|home:317.476:319.587>
+[05:20.05]{agent:v1}
