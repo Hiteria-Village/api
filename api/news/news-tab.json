@@ -1,13 +1,13 @@
 {
   "items": [
     {
-      "title": "Coming Soonish",
+      "title": "Week 47 - Out Now!",
       "description": "Get ready for a drop of crushing breakdowns and heavy riffs, This week brings more rock, metal, and punk!\nDrop 1: Reflection and Whispers of Your Death: Wednesday!\nDrop 2: In Too Deep and Tears Don't Fall: Friday!",
       "imageUrl": "https://raw.githubusercontent.com/Hiteria-Village/api/main/api/news/octave_week_47.png",
       "tabActiveTime": 	1797256800             
     },
     {       
-      "title": "Octavemas Is Here!",
+      "title": "Octavemas Is Ending Soon!",
       "description": "Press E to open the side-menu and click the Event button to open your Octavemas event tab! Check out some nice rewards provided by Santanox and his little elves!",
       "imageUrl": "https://raw.githubusercontent.com/Hiteria-Village/api/main/api/news/octavemas.png"       
     }

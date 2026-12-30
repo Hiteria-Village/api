@@ -1,27 +1,47 @@
 [
    {
-    "itemRef": "sid_212",
+    "itemRef": "sid_230",
     "cost": 500,
     "layout": "SMALL",
     "isNew": true
+   },
+   {
+    "itemRef": "sid_227",
+    "cost": 500,
+    "layout": "SMALL",
+    "isNew": true
+   },
+   {
+    "itemRef": "sid_220",
+    "cost": 500,
+    "layout": "SMALL",
+    "isNew": true
+   },
+   {
+    "itemRef": "sid_208",
+    "cost": 500,
+    "layout": "SMALL",
+    "isNew": true
+   },
+   {
+    "itemRef": "sid_212",
+    "cost": 500,
+    "layout": "SMALL"
    },
    {
     "itemRef": "sid_211",
     "cost": 500,
-    "layout": "SMALL",
-    "isNew": true
+    "layout": "SMALL"
    },
    {
     "itemRef": "sid_197",
     "cost": 500,
-    "layout": "SMALL",
-    "isNew": true
+    "layout": "SMALL"
    },
    {
     "itemRef": "sid_189",
     "cost": 500,
-    "layout": "SMALL",
-    "isNew": true
+    "layout": "SMALL"
    },
    {
     "itemRef": "sid_215",
