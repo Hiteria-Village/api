@@ -513,7 +513,7 @@
       "name": "Week 47 | Music Pack",
       "description": "It's been a while since I looked at my reflection",
       "basePrice": 2000,
-      "items": ["sid_227", "sid_229", "sid_230", "sid_208"],
+      "items": ["sid_227", "sid_220", "sid_230", "sid_208"],
       "discount": 30,
       "ifOwned1": 40,
       "ifOwned2": 60,
