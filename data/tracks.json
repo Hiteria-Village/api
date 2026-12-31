@@ -876,7 +876,7 @@
     "bpm": 102,
     "key": "D# Major",
     "duration": "4m 24s",
-    "album": "Unknown Album",
+    "album": "Songs About Jane",
     "genre": "Indie/Alternative",
     "rating": "Everyone",
     "difficulties": {
@@ -975,7 +975,7 @@
     "bpm": 99,
     "key": "C# Major",
     "duration": "2m 44s",
-    "album": "Unknown Album",
+    "album": "Enmore (Single)",
     "genre": "Punk/Ska/Hardcore",
     "rating": "Everyone",
     "difficulties": {
@@ -1024,7 +1024,7 @@
     "bpm": 128,
     "key": "F Major",
     "duration": "5m 07s",
-    "album": "Unknown Album",
+    "album": "Absolution",
     "genre": "Rock/Metal",
     "rating": "Everyone",
     "sid": "sid_21",
@@ -1621,6 +1621,7 @@
     "duration": "3m 09s",
     "genre": "Other",
     "rating": "Everyone",
+    "album": "Funny Song (Single)",
     "difficulties": {
       "vocals": 2,
       "lead": 3,
@@ -1670,6 +1671,7 @@
     "duration": "2m 41s",
     "genre": "Dance/Electronic",
     "rating": "Everyone",
+    "album": "Crab Rave (Single)",
     "difficulties": {
       "lead": 4,
       "bass": 3,
@@ -1716,6 +1718,7 @@
     "bpm": 156,
     "key": "C Minor",
     "duration": "3m 15s",
+    "album": "Bad Piggies (Original Game Soundtrack)",
     "genre": "Dance/Electronic",
     "rating": "Everyone",
     "difficulties": {
@@ -1867,6 +1870,7 @@
     "duration": "6m 41s",
     "genre": "Rock/Metal",
     "rating": "Everyone",
+    "album": "Hotel California",
     "difficulties": {
       "vocals": 2,
       "lead": 4,
@@ -1917,6 +1921,7 @@
     "duration": "3m 31s",
     "genre": "Pop",
     "rating": "Everyone",
+    "album": "Oops!...I Did It Again",
     "difficulties": {
       "vocals": 3,
       "lead": 3,
@@ -2157,6 +2162,7 @@
   "coldcall": {
     "title": "Cold Call",
     "artist": "UpGoofed",
+    "album": "MONSTER EMPLOYER OST",
     "releaseYear": 2025,
     "cover": "coldcall.png",
     "bpm": 92,
@@ -2849,6 +2855,7 @@
   "goodolddays": {
     "title": "Good Old Days (Classixx Remix)",
     "artist": "JR JR",
+    "album": "Good Old Days (Single)",
     "releaseYear": 2021,
     "cover": "goodolddays.png",
     "bpm": 95,
@@ -3396,7 +3403,7 @@
     "bpm": 90,
     "key": "A# Major",
     "duration": "2m 29s",
-    "album": "Single",
+    "album": "We Don't Get Along (Single)",
     "genre": "Rap/Hip-Hop",
     "rating": "Everyone",
     "difficulties": {
@@ -3445,7 +3452,7 @@
     "bpm": 89,
     "key": "D# Major",
     "duration": "3m 35s",
-    "album": "Single",
+    "album": "BALLADS 1",
     "genre": "Pop",
     "rating": "Everyone",
     "difficulties": {
@@ -3495,7 +3502,7 @@
     "bpm": 128,
     "key": "G# Minor",
     "duration": "2m 18s",
-    "album": "Single",
+    "album": "bbno$",
     "genre": "Rap/Hip-Hop",
     "rating": "Everyone",
     "difficulties": {
@@ -3595,7 +3602,7 @@
     "bpm": 100,
     "key": "C Major",
     "duration": "3m 21s",
-    "album": "Single",
+    "album": "Harvey Waters",
     "genre": "Indie/Alternative",
     "rating": "Everyone",
     "difficulties": {
@@ -3645,7 +3652,7 @@
     "bpm": 106,
     "key": "E Minor",
     "duration": "3m 28s",
-    "album": "Single",
+    "album": "Them vs. You vs. Me",
     "genre": "Rock/Metal",
     "rating": "Everyone",
     "difficulties": {
@@ -3694,7 +3701,7 @@
     "bpm": 128,
     "key": "D Minor",
     "duration": "5m 01s",
-    "album": "Single",
+    "album": "Hail to the King",
     "genre": "Rock/Metal",
     "rating": "Everyone",
     "difficulties": {
@@ -3743,7 +3750,7 @@
     "bpm": 144,
     "key": "E Major",
     "duration": "2m 43s",
-    "album": "Single",
+    "album": "Summertime Friends",
     "genre": "Dance/Electronic",
     "rating": "Everyone",
     "difficulties": {
@@ -3792,7 +3799,7 @@
     "bpm": 95,
     "key": "C Minor",
     "duration": "3m 51s",
-    "album": "Single",
+    "album": "SHADOW THE HEDGEHOG OFFICIAL SOUNDTRACK",
     "genre": "Rock/Metal",
     "rating": "Everyone",
     "difficulties": {
@@ -4427,6 +4434,7 @@
   "nerdvsgeek": {
     "title": "Epic Rap Battle: Nerd vs. Geek",
     "artist": "Rhett and Link",
+    "album": "Epic Rap Battle: Nerd vs. Geek (Single)",
     "releaseYear": 2013,
     "cover": "nerdvsgeek.png",
     "bpm": 91,
@@ -4679,7 +4687,7 @@
     "bpm": 128,
     "key": "D# Major",
     "duration": "3m 11s",
-    "album": "Smash (Deluxe)",
+    "album": "Smash",
     "genre": "Dance/Electronic",
     "rating": "Everyone",
     "difficulties": {
@@ -4873,6 +4881,7 @@
   "wabbywabbo": {
     "title": "Wabby Wabbo (Plants vs Zombies)",
     "artist": "Crazy Dave",
+    "album": "Wabby Wabbo (Plants vs Zombies) (Single)",
     "releaseYear": 2011,
     "cover": "wabbywabbo.png",
     "bpm": 95,
@@ -5116,14 +5125,14 @@
     "charter": "Eezku, Equinox"
   },
   "grannyfunk": {
-    "title": "Granny Funk",
+    "title": "GRANNY FUNK",
     "artist": "DSHZS",
     "releaseYear": 2026,
     "cover": "grannyfunk.png",
     "bpm": 130,
     "key": "C♯ Major",
     "duration": "1m 30s",
-    "album": "Granny Funk",
+    "album": "GRANNY FUNK",
     "genre": "Dance/Electronic",
     "rating": "Everyone",
     "difficulties": {
@@ -6267,7 +6276,7 @@
     "bpm": 170,
     "key": "E Major",
     "duration": "2m 11s",
-    "album": "money talks right",
+    "album": "money talks right (Single)",
     "genre": "Rap/Hip-Hop",
     "rating": "Everyone",
     "difficulties": {
@@ -6464,7 +6473,7 @@
     "bpm": 132,
     "key": "G Minor",
     "duration": "3m 19s",
-    "album": "You Make Me Feel...",
+    "album": "Night Shades",
     "genre": "Dance/Electronic",
     "rating": "Everyone",
     "difficulties": {
@@ -7406,7 +7415,7 @@
     "bpm": 104,
     "key": "C Minor",
     "duration": "2m 21s",
-    "album": "Master Of Humanity (Lord Verity)",
+    "album": "Master Of Humanity (Lord Verity) (Single)",
     "genre": "Pop",
     "rating": "Everyone",
     "difficulties": {
@@ -7702,7 +7711,7 @@
     "bpm": 90,
     "key": "E Minor",
     "duration": "3m 52s",
-    "album": "Chasing Shadows",
+    "album": "Chasing Shadows (Single)",
     "genre": "Rock/Metal",
     "rating": "Everyone",
     "difficulties": {
@@ -8048,7 +8057,7 @@
     "bpm": 95,
     "key": "C# Minor",
     "duration": "2m 05s",
-    "album": "GOODTEK",
+    "album": "GOODTEK (Single)",
     "genre": "Dance/Electronic",
     "rating": "Everyone",
     "difficulties": {
