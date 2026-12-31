@@ -518,6 +518,26 @@
       "ifOwned1": 40,
       "ifOwned2": 60,
       "visualOverride": null
+    }, 
+    "music_bundle_53": {
+      "name": "Octavemas Tracks | Music Pack",
+      "description": "Even with the festive season over, these tracks are too good to be left out!",
+      "basePrice": 2000,
+      "items": ["sid_202", "sid_214", "sid_206", "sid_209"],
+      "discount": 30,
+      "ifOwned1": 40,
+      "ifOwned2": 60,
+      "visualOverride": null
+    }, 
+    "music_bundle_54": {
+      "name": "Octavemas Cosmetics | Cosmetic Pack",
+      "description": "Nothing screams \"wow, this really was a beautiful octavemas\" quite like these cosmetics!",
+      "basePrice": 4000,
+      "items": ["mid_33", "mid_34", "mid_35", "mid_36", "mid_37", "eid_08", "eid_16", "nid_07", "nid_06", "pt_19"],
+      "discount": 30,
+      "ifOwned1": 40,
+      "ifOwned2": 60,
+      "visualOverride": null
     }
   }
-}
+}            
