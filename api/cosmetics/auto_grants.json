@@ -47,5 +47,13 @@
   {
     "type": "cosmetic",
     "id": "eid_01"
+  },
+  {
+    "type": "cosmetic",
+    "id": "rank_117"
+  },
+  {
+    "type": "cosmetic",
+    "id": "rank_118"        
   }
 ]
